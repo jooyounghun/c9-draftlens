@@ -1,0 +1,3749 @@
+{
+  "meta": {
+    "generated": "2026-12-10",
+    "source": "GRID stl-hackathon-2026-grid-starter (lol/ + meta/), 2025-2026 seasons",
+    "leagues": [
+      "LCK",
+      "LEC",
+      "LTA North",
+      "LTA South",
+      "LCS"
+    ],
+    "seriesAnalyzed": 745,
+    "gamesAnalyzed": 1741,
+    "filesRead": 130,
+    "dataDragonVersion": "16.24.1",
+    "notes": "Picks/wins from meta/rosters.csv + meta/games.csv; bans, first picks and objectives from lol/ feed events. Feed pick counts validated against roster pick counts per team. Invalid sessions (session_valid=false) excluded."
+  },
+  "teams": {
+    "47351": {
+      "id": "47351",
+      "name": "Cloud9 Kia",
+      "league": "LCS",
+      "series": 53,
+      "games": 142,
+      "wins": 90,
+      "picks": {
+        "Aatrox": {
+          "games": 3,
+          "wins": 1
+        },
+        "Ahri": {
+          "games": 3,
+          "wins": 0
+        },
+        "Akali": {
+          "games": 5,
+          "wins": 3
+        },
+        "Alistar": {
+          "games": 17,
+          "wins": 13
+        },
+        "Ambessa": {
+          "games": 20,
+          "wins": 14
+        },
+        "Anivia": {
+          "games": 2,
+          "wins": 0
+        },
+        "Annie": {
+          "games": 8,
+          "wins": 5
+        },
+        "Aphelios": {
+          "games": 2,
+          "wins": 1
+        },
+        "Ashe": {
+          "games": 7,
+          "wins": 6
+        },
+        "Aurora": {
+          "games": 15,
+          "wins": 10
+        },
+        "Azir": {
+          "games": 13,
+          "wins": 9
+        },
+        "Bard": {
+          "games": 13,
+          "wins": 8
+        },
+        "Blitzcrank": {
+          "games": 1,
+          "wins": 0
+        },
+        "Braum": {
+          "games": 6,
+          "wins": 5
+        },
+        "Caitlyn": {
+          "games": 4,
+          "wins": 1
+        },
+        "Camille": {
+          "games": 5,
+          "wins": 4
+        },
+        "Cassiopeia": {
+          "games": 9,
+          "wins": 6
+        },
+        "Corki": {
+          "games": 24,
+          "wins": 18
+        },
+        "Ezreal": {
+          "games": 22,
+          "wins": 14
+        },
+        "Galio": {
+          "games": 6,
+          "wins": 4
+        },
+        "Gnar": {
+          "games": 20,
+          "wins": 16
+        },
+        "Gwen": {
+          "games": 7,
+          "wins": 5
+        },
+        "Hwei": {
+          "games": 5,
+          "wins": 2
+        },
+        "Jarvan IV": {
+          "games": 12,
+          "wins": 7
+        },
+        "Jax": {
+          "games": 1,
+          "wins": 0
+        },
+        "Jayce": {
+          "games": 5,
+          "wins": 2
+        },
+        "Jhin": {
+          "games": 10,
+          "wins": 6
+        },
+        "K'Sante": {
+          "games": 14,
+          "wins": 8
+        },
+        "Kai'Sa": {
+          "games": 4,
+          "wins": 3
+        },
+        "Kalista": {
+          "games": 6,
+          "wins": 4
+        },
+        "Karma": {
+          "games": 9,
+          "wins": 6
+        },
+        "Kennen": {
+          "games": 1,
+          "wins": 1
+        },
+        "Lee Sin": {
+          "games": 5,
+          "wins": 2
+        },
+        "Leona": {
+          "games": 8,
+          "wins": 3
+        },
+        "Lillia": {
+          "games": 2,
+          "wins": 2
+        },
+        "Locke": {
+          "games": 1,
+          "wins": 1
+        },
+        "Lucian": {
+          "games": 7,
+          "wins": 2
+        },
+        "Lulu": {
+          "games": 8,
+          "wins": 2
+        },
+        "Malphite": {
+          "games": 4,
+          "wins": 2
+        },
+        "Maokai": {
+          "games": 6,
+          "wins": 4
+        },
+        "Mel": {
+          "games": 1,
+          "wins": 0
+        },
+        "Milio": {
+          "games": 3,
+          "wins": 0
+        },
+        "Miss Fortune": {
+          "games": 2,
+          "wins": 2
+        },
+        "Naafiri": {
+          "games": 5,
+          "wins": 5
+        },
+        "Nami": {
+          "games": 8,
+          "wins": 6
+        },
+        "Nautilus": {
+          "games": 15,
+          "wins": 8
+        },
+        "Neeko": {
+          "games": 11,
+          "wins": 9
+        },
+        "Nidalee": {
+          "games": 2,
+          "wins": 1
+        },
+        "Nocturne": {
+          "games": 10,
+          "wins": 4
+        },
+        "Olaf": {
+          "games": 2,
+          "wins": 1
+        },
+        "Orianna": {
+          "games": 15,
+          "wins": 12
+        },
+        "Ornn": {
+          "games": 2,
+          "wins": 1
+        },
+        "Pantheon": {
+          "games": 6,
+          "wins": 3
+        },
+        "Poppy": {
+          "games": 12,
+          "wins": 9
+        },
+        "Rakan": {
+          "games": 13,
+          "wins": 10
+        },
+        "Rek'Sai": {
+          "games": 4,
+          "wins": 2
+        },
+        "Rell": {
+          "games": 6,
+          "wins": 4
+        },
+        "Renata Glasc": {
+          "games": 6,
+          "wins": 5
+        },
+        "Renekton": {
+          "games": 21,
+          "wins": 14
+        },
+        "Rumble": {
+          "games": 15,
+          "wins": 9
+        },
+        "Ryze": {
+          "games": 9,
+          "wins": 1
+        },
+        "Sejuani": {
+          "games": 15,
+          "wins": 9
+        },
+        "Senna": {
+          "games": 10,
+          "wins": 6
+        },
+        "Seraphine": {
+          "games": 9,
+          "wins": 7
+        },
+        "Shen": {
+          "games": 2,
+          "wins": 2
+        },
+        "Sion": {
+          "games": 8,
+          "wins": 6
+        },
+        "Sivir": {
+          "games": 6,
+          "wins": 6
+        },
+        "Skarner": {
+          "games": 13,
+          "wins": 7
+        },
+        "Smolder": {
+          "games": 2,
+          "wins": 0
+        },
+        "Swain": {
+          "games": 1,
+          "wins": 1
+        },
+        "Sylas": {
+          "games": 9,
+          "wins": 8
+        },
+        "Syndra": {
+          "games": 4,
+          "wins": 3
+        },
+        "Taliyah": {
+          "games": 16,
+          "wins": 12
+        },
+        "Thresh": {
+          "games": 2,
+          "wins": 1
+        },
+        "Tristana": {
+          "games": 3,
+          "wins": 2
+        },
+        "Trundle": {
+          "games": 6,
+          "wins": 4
+        },
+        "Twisted Fate": {
+          "games": 5,
+          "wins": 2
+        },
+        "Varus": {
+          "games": 14,
+          "wins": 11
+        },
+        "Vayne": {
+          "games": 1,
+          "wins": 1
+        },
+        "Vex": {
+          "games": 1,
+          "wins": 0
+        },
+        "Vi": {
+          "games": 18,
+          "wins": 12
+        },
+        "Viktor": {
+          "games": 6,
+          "wins": 4
+        },
+        "Vladimir": {
+          "games": 1,
+          "wins": 0
+        },
+        "Volibear": {
+          "games": 1,
+          "wins": 0
+        },
+        "Wukong": {
+          "games": 15,
+          "wins": 10
+        },
+        "Xayah": {
+          "games": 2,
+          "wins": 2
+        },
+        "Xin Zhao": {
+          "games": 10,
+          "wins": 5
+        },
+        "Yone": {
+          "games": 10,
+          "wins": 6
+        },
+        "Yorick": {
+          "games": 3,
+          "wins": 1
+        },
+        "Yunara": {
+          "games": 12,
+          "wins": 5
+        },
+        "Zaahen": {
+          "games": 1,
+          "wins": 1
+        },
+        "Zeri": {
+          "games": 2,
+          "wins": 1
+        },
+        "Ziggs": {
+          "games": 12,
+          "wins": 7
+        },
+        "Zyra": {
+          "games": 2,
+          "wins": 2
+        }
+      },
+      "bans": {
+        "Varus": 35,
+        "Pantheon": 28,
+        "Orianna": 25,
+        "Karma": 25,
+        "Lucian": 25,
+        "Neeko": 23,
+        "Nocturne": 23,
+        "Jayce": 22,
+        "Cassiopeia": 20,
+        "Vi": 20,
+        "Rumble": 19,
+        "Annie": 19,
+        "Ambessa": 15,
+        "Azir": 15,
+        "Kalista": 14,
+        "Yone": 14,
+        "Olaf": 14,
+        "Nautilus": 13,
+        "Ryze": 13,
+        "Poppy": 12,
+        "Lee Sin": 12,
+        "Gnar": 11,
+        "Akali": 11,
+        "Jarvan IV": 10,
+        "Anivia": 10,
+        "K'Sante": 9,
+        "Ezreal": 9,
+        "Taliyah": 9,
+        "Galio": 9,
+        "Trundle": 9,
+        "Aurora": 9,
+        "Syndra": 8,
+        "LeBlanc": 8,
+        "Skarner": 7,
+        "Ziggs": 7,
+        "Xin Zhao": 7,
+        "Caitlyn": 7,
+        "Rakan": 7,
+        "Jax": 6,
+        "Renekton": 6,
+        "Gwen": 6,
+        "Ahri": 6,
+        "Yorick": 6,
+        "Senna": 5,
+        "Wukong": 5,
+        "Locke": 5,
+        "Kai'Sa": 4,
+        "Bard": 4,
+        "Sion": 4,
+        "Braum": 4,
+        "Naafiri": 4,
+        "Jhin": 4,
+        "Yunara": 4,
+        "Malphite": 4,
+        "Dr. Mundo": 4,
+        "Nasus": 4,
+        "Ivern": 3,
+        "Maokai": 3,
+        "Corki": 3,
+        "Alistar": 3,
+        "Ornn": 3,
+        "Sivir": 3,
+        "Twisted Fate": 3,
+        "Shen": 3,
+        "Sylas": 3,
+        "Lulu": 3,
+        "Zeri": 3,
+        "Vayne": 3,
+        "Renata Glasc": 2,
+        "Ashe": 2,
+        "Hwei": 2,
+        "Mel": 2,
+        "Draven": 2,
+        "Tristana": 2,
+        "Viktor": 2,
+        "Sett": 2,
+        "Qiyana": 2,
+        "Nami": 2,
+        "Shyvana": 2,
+        "Elise": 1,
+        "Jinx": 1,
+        "Lillia": 1,
+        "Gragas": 1,
+        "Miss Fortune": 1,
+        "Milio": 1,
+        "Irelia": 1,
+        "Camille": 1,
+        "Kha'Zix": 1,
+        "Seraphine": 1,
+        "Kled": 1,
+        "Volibear": 1
+      },
+      "firstPicks": {
+        "Varus": 10,
+        "Ezreal": 9,
+        "Vi": 8,
+        "Azir": 8,
+        "Yone": 7,
+        "Orianna": 7,
+        "Ambessa": 5,
+        "Corki": 5,
+        "Rumble": 5,
+        "Taliyah": 5,
+        "Yunara": 5,
+        "Ashe": 5,
+        "Gwen": 4,
+        "Cassiopeia": 4,
+        "Aurora": 3,
+        "Ziggs": 3,
+        "Kalista": 3,
+        "Renekton": 3,
+        "Karma": 3,
+        "Jarvan IV": 3,
+        "K'Sante": 2,
+        "Xin Zhao": 2,
+        "Ryze": 2,
+        "Gnar": 2,
+        "Pantheon": 2,
+        "Seraphine": 2,
+        "Nocturne": 2,
+        "Caitlyn": 2,
+        "Jayce": 1,
+        "Wukong": 1,
+        "Skarner": 1,
+        "Naafiri": 1,
+        "Maokai": 1,
+        "Senna": 1,
+        "Neeko": 1,
+        "Leona": 1,
+        "Sylas": 1,
+        "Trundle": 1,
+        "Rek'Sai": 1,
+        "Nami": 1,
+        "Sejuani": 1,
+        "Twisted Fate": 1,
+        "Lulu": 1,
+        "Lee Sin": 1,
+        "Bard": 1,
+        "Jhin": 1,
+        "Lucian": 1,
+        "Kennen": 1,
+        "Syndra": 1
+      },
+      "picksByGame": {
+        "1": {
+          "Akali": 2,
+          "Alistar": 7,
+          "Ambessa": 9,
+          "Anivia": 2,
+          "Annie": 3,
+          "Ashe": 3,
+          "Aurora": 4,
+          "Azir": 11,
+          "Bard": 4,
+          "Braum": 2,
+          "Camille": 1,
+          "Cassiopeia": 3,
+          "Corki": 14,
+          "Ezreal": 14,
+          "Galio": 3,
+          "Gnar": 7,
+          "Gwen": 4,
+          "Hwei": 1,
+          "Jarvan IV": 5,
+          "Jayce": 2,
+          "Jhin": 2,
+          "K'Sante": 7,
+          "Kai'Sa": 1,
+          "Kalista": 2,
+          "Karma": 4,
+          "Lee Sin": 3,
+          "Leona": 4,
+          "Lucian": 1,
+          "Lulu": 2,
+          "Malphite": 1,
+          "Miss Fortune": 1,
+          "Naafiri": 2,
+          "Nami": 2,
+          "Nautilus": 6,
+          "Neeko": 4,
+          "Nidalee": 1,
+          "Nocturne": 4,
+          "Olaf": 1,
+          "Orianna": 7,
+          "Ornn": 1,
+          "Pantheon": 4,
+          "Poppy": 2,
+          "Rakan": 7,
+          "Rell": 5,
+          "Renata Glasc": 1,
+          "Renekton": 6,
+          "Rumble": 7,
+          "Ryze": 3,
+          "Sejuani": 5,
+          "Senna": 2,
+          "Seraphine": 3,
+          "Sion": 4,
+          "Sivir": 2,
+          "Skarner": 2,
+          "Sylas": 2,
+          "Syndra": 3,
+          "Taliyah": 7,
+          "Tristana": 1,
+          "Twisted Fate": 1,
+          "Varus": 8,
+          "Vi": 13,
+          "Viktor": 1,
+          "Wukong": 6,
+          "Xin Zhao": 3,
+          "Yone": 2,
+          "Yorick": 1,
+          "Yunara": 2,
+          "Zaahen": 1,
+          "Ziggs": 3,
+          "Zyra": 1
+        },
+        "2": {
+          "Ahri": 2,
+          "Akali": 1,
+          "Alistar": 4,
+          "Ambessa": 7,
+          "Annie": 5,
+          "Ashe": 4,
+          "Aurora": 7,
+          "Azir": 1,
+          "Bard": 4,
+          "Braum": 2,
+          "Caitlyn": 2,
+          "Cassiopeia": 2,
+          "Corki": 7,
+          "Ezreal": 4,
+          "Galio": 2,
+          "Gnar": 4,
+          "Gwen": 1,
+          "Jarvan IV": 5,
+          "Jax": 1,
+          "Jayce": 1,
+          "Jhin": 6,
+          "K'Sante": 5,
+          "Kai'Sa": 1,
+          "Kalista": 1,
+          "Karma": 2,
+          "Lee Sin": 2,
+          "Leona": 1,
+          "Lillia": 2,
+          "Locke": 1,
+          "Lucian": 5,
+          "Lulu": 3,
+          "Malphite": 1,
+          "Maokai": 2,
+          "Milio": 3,
+          "Miss Fortune": 1,
+          "Naafiri": 2,
+          "Nami": 4,
+          "Nautilus": 6,
+          "Neeko": 3,
+          "Nidalee": 1,
+          "Nocturne": 4,
+          "Orianna": 4,
+          "Ornn": 1,
+          "Pantheon": 1,
+          "Poppy": 4,
+          "Rakan": 2,
+          "Rell": 1,
+          "Renata Glasc": 1,
+          "Renekton": 11,
+          "Rumble": 6,
+          "Ryze": 2,
+          "Sejuani": 4,
+          "Senna": 2,
+          "Seraphine": 6,
+          "Shen": 1,
+          "Sion": 2,
+          "Skarner": 6,
+          "Sylas": 2,
+          "Taliyah": 5,
+          "Trundle": 3,
+          "Varus": 4,
+          "Vayne": 1,
+          "Vi": 2,
+          "Viktor": 5,
+          "Volibear": 1,
+          "Wukong": 3,
+          "Xayah": 2,
+          "Xin Zhao": 4,
+          "Yone": 6,
+          "Yorick": 1,
+          "Yunara": 6,
+          "Ziggs": 4
+        },
+        "3": {
+          "Aatrox": 3,
+          "Ahri": 1,
+          "Alistar": 4,
+          "Ambessa": 2,
+          "Aphelios": 1,
+          "Aurora": 1,
+          "Azir": 1,
+          "Bard": 3,
+          "Blitzcrank": 1,
+          "Caitlyn": 1,
+          "Camille": 4,
+          "Cassiopeia": 4,
+          "Corki": 2,
+          "Ezreal": 4,
+          "Galio": 1,
+          "Gnar": 6,
+          "Gwen": 2,
+          "Hwei": 2,
+          "Jarvan IV": 1,
+          "Jayce": 1,
+          "K'Sante": 1,
+          "Kai'Sa": 1,
+          "Kalista": 2,
+          "Karma": 2,
+          "Leona": 1,
+          "Lucian": 1,
+          "Lulu": 2,
+          "Malphite": 2,
+          "Maokai": 4,
+          "Mel": 1,
+          "Naafiri": 1,
+          "Nami": 2,
+          "Nautilus": 3,
+          "Neeko": 3,
+          "Nocturne": 1,
+          "Orianna": 4,
+          "Poppy": 6,
+          "Rakan": 3,
+          "Rek'Sai": 1,
+          "Renata Glasc": 2,
+          "Renekton": 2,
+          "Rumble": 2,
+          "Ryze": 2,
+          "Sejuani": 4,
+          "Senna": 3,
+          "Sion": 1,
+          "Sivir": 2,
+          "Skarner": 3,
+          "Smolder": 1,
+          "Sylas": 2,
+          "Syndra": 1,
+          "Taliyah": 3,
+          "Thresh": 1,
+          "Tristana": 1,
+          "Trundle": 1,
+          "Twisted Fate": 3,
+          "Varus": 2,
+          "Vex": 1,
+          "Vi": 2,
+          "Wukong": 4,
+          "Xin Zhao": 1,
+          "Yone": 2,
+          "Yunara": 3,
+          "Ziggs": 5
+        },
+        "4": {
+          "Akali": 1,
+          "Alistar": 1,
+          "Ambessa": 2,
+          "Aphelios": 1,
+          "Aurora": 3,
+          "Bard": 2,
+          "Braum": 2,
+          "Caitlyn": 1,
+          "Corki": 1,
+          "Hwei": 1,
+          "Jayce": 1,
+          "Jhin": 1,
+          "Karma": 1,
+          "Kennen": 1,
+          "Nocturne": 1,
+          "Olaf": 1,
+          "Pantheon": 1,
+          "Rakan": 1,
+          "Rek'Sai": 1,
+          "Renata Glasc": 1,
+          "Renekton": 2,
+          "Ryze": 1,
+          "Senna": 1,
+          "Shen": 1,
+          "Sion": 1,
+          "Sivir": 2,
+          "Skarner": 2,
+          "Smolder": 1,
+          "Sylas": 3,
+          "Taliyah": 1,
+          "Thresh": 1,
+          "Tristana": 1,
+          "Trundle": 1,
+          "Vi": 1,
+          "Wukong": 2,
+          "Xin Zhao": 2,
+          "Yorick": 1,
+          "Yunara": 1
+        },
+        "5": {
+          "Akali": 1,
+          "Alistar": 1,
+          "Gnar": 3,
+          "Hwei": 1,
+          "Jarvan IV": 1,
+          "Jhin": 1,
+          "K'Sante": 1,
+          "Kai'Sa": 1,
+          "Kalista": 1,
+          "Leona": 2,
+          "Lulu": 1,
+          "Neeko": 1,
+          "Rek'Sai": 2,
+          "Renata Glasc": 1,
+          "Ryze": 1,
+          "Sejuani": 2,
+          "Senna": 2,
+          "Swain": 1,
+          "Trundle": 1,
+          "Twisted Fate": 1,
+          "Vladimir": 1,
+          "Zeri": 2,
+          "Zyra": 1
+        }
+      },
+      "objectives": {
+        "firstBlood": {
+          "taken": 80,
+          "games": 142
+        },
+        "firstDragon": {
+          "taken": 78,
+          "games": 142
+        },
+        "firstHerald": {
+          "taken": 83,
+          "games": 142
+        },
+        "firstBaron": {
+          "taken": 89,
+          "games": 142
+        },
+        "firstTower": {
+          "taken": 74,
+          "games": 142
+        }
+      }
+    },
+    "47363": {
+      "id": "47363",
+      "name": "Team Liquid Alienware",
+      "league": "LCS",
+      "series": 46,
+      "games": 113,
+      "wins": 64,
+      "picks": {
+        "Aatrox": {
+          "games": 1,
+          "wins": 0
+        },
+        "Ahri": {
+          "games": 6,
+          "wins": 2
+        },
+        "Akali": {
+          "games": 2,
+          "wins": 2
+        },
+        "Alistar": {
+          "games": 9,
+          "wins": 4
+        },
+        "Ambessa": {
+          "games": 6,
+          "wins": 4
+        },
+        "Annie": {
+          "games": 8,
+          "wins": 4
+        },
+        "Aphelios": {
+          "games": 5,
+          "wins": 2
+        },
+        "Ashe": {
+          "games": 8,
+          "wins": 6
+        },
+        "Aurelion Sol": {
+          "games": 1,
+          "wins": 1
+        },
+        "Aurora": {
+          "games": 6,
+          "wins": 2
+        },
+        "Azir": {
+          "games": 12,
+          "wins": 7
+        },
+        "Bard": {
+          "games": 5,
+          "wins": 4
+        },
+        "Blitzcrank": {
+          "games": 1,
+          "wins": 0
+        },
+        "Braum": {
+          "games": 1,
+          "wins": 0
+        },
+        "Caitlyn": {
+          "games": 5,
+          "wins": 4
+        },
+        "Camille": {
+          "games": 2,
+          "wins": 1
+        },
+        "Cassiopeia": {
+          "games": 5,
+          "wins": 2
+        },
+        "Corki": {
+          "games": 10,
+          "wins": 6
+        },
+        "Dr. Mundo": {
+          "games": 1,
+          "wins": 0
+        },
+        "Draven": {
+          "games": 1,
+          "wins": 1
+        },
+        "Ezreal": {
+          "games": 15,
+          "wins": 8
+        },
+        "Galio": {
+          "games": 8,
+          "wins": 4
+        },
+        "Gangplank": {
+          "games": 2,
+          "wins": 1
+        },
+        "Gnar": {
+          "games": 5,
+          "wins": 2
+        },
+        "Gragas": {
+          "games": 4,
+          "wins": 1
+        },
+        "Gwen": {
+          "games": 3,
+          "wins": 1
+        },
+        "Hwei": {
+          "games": 1,
+          "wins": 1
+        },
+        "Jarvan IV": {
+          "games": 10,
+          "wins": 5
+        },
+        "Jax": {
+          "games": 6,
+          "wins": 3
+        },
+        "Jayce": {
+          "games": 4,
+          "wins": 3
+        },
+        "Jhin": {
+          "games": 7,
+          "wins": 2
+        },
+        "Jinx": {
+          "games": 1,
+          "wins": 0
+        },
+        "K'Sante": {
+          "games": 6,
+          "wins": 3
+        },
+        "Kai'Sa": {
+          "games": 13,
+          "wins": 8
+        },
+        "Kalista": {
+          "games": 5,
+          "wins": 3
+        },
+        "Karma": {
+          "games": 5,
+          "wins": 1
+        },
+        "LeBlanc": {
+          "games": 1,
+          "wins": 0
+        },
+        "Lee Sin": {
+          "games": 6,
+          "wins": 5
+        },
+        "Leona": {
+          "games": 3,
+          "wins": 0
+        },
+        "Lillia": {
+          "games": 2,
+          "wins": 2
+        },
+        "Lissandra": {
+          "games": 1,
+          "wins": 1
+        },
+        "Locke": {
+          "games": 1,
+          "wins": 1
+        },
+        "Lucian": {
+          "games": 8,
+          "wins": 4
+        },
+        "Lulu": {
+          "games": 4,
+          "wins": 2
+        },
+        "Maokai": {
+          "games": 1,
+          "wins": 1
+        },
+        "Mel": {
+          "games": 1,
+          "wins": 0
+        },
+        "Milio": {
+          "games": 4,
+          "wins": 2
+        },
+        "Naafiri": {
+          "games": 10,
+          "wins": 8
+        },
+        "Nami": {
+          "games": 5,
+          "wins": 3
+        },
+        "Nautilus": {
+          "games": 11,
+          "wins": 7
+        },
+        "Neeko": {
+          "games": 14,
+          "wins": 9
+        },
+        "Nocturne": {
+          "games": 3,
+          "wins": 2
+        },
+        "Orianna": {
+          "games": 8,
+          "wins": 4
+        },
+        "Ornn": {
+          "games": 6,
+          "wins": 6
+        },
+        "Pantheon": {
+          "games": 15,
+          "wins": 11
+        },
+        "Poppy": {
+          "games": 7,
+          "wins": 4
+        },
+        "Qiyana": {
+          "games": 1,
+          "wins": 1
+        },
+        "Rakan": {
+          "games": 16,
+          "wins": 9
+        },
+        "Rek'Sai": {
+          "games": 1,
+          "wins": 0
+        },
+        "Rell": {
+          "games": 12,
+          "wins": 8
+        },
+        "Renata Glasc": {
+          "games": 8,
+          "wins": 4
+        },
+        "Renekton": {
+          "games": 18,
+          "wins": 11
+        },
+        "Rumble": {
+          "games": 19,
+          "wins": 11
+        },
+        "Ryze": {
+          "games": 11,
+          "wins": 9
+        },
+        "Sejuani": {
+          "games": 4,
+          "wins": 3
+        },
+        "Senna": {
+          "games": 2,
+          "wins": 1
+        },
+        "Seraphine": {
+          "games": 7,
+          "wins": 6
+        },
+        "Shen": {
+          "games": 4,
+          "wins": 4
+        },
+        "Shyvana": {
+          "games": 1,
+          "wins": 0
+        },
+        "Sion": {
+          "games": 16,
+          "wins": 8
+        },
+        "Sivir": {
+          "games": 1,
+          "wins": 0
+        },
+        "Skarner": {
+          "games": 7,
+          "wins": 5
+        },
+        "Smolder": {
+          "games": 1,
+          "wins": 0
+        },
+        "Sona": {
+          "games": 1,
+          "wins": 0
+        },
+        "Sylas": {
+          "games": 2,
+          "wins": 1
+        },
+        "Syndra": {
+          "games": 1,
+          "wins": 1
+        },
+        "Tahm Kench": {
+          "games": 1,
+          "wins": 0
+        },
+        "Taliyah": {
+          "games": 14,
+          "wins": 9
+        },
+        "Thresh": {
+          "games": 1,
+          "wins": 0
+        },
+        "Tristana": {
+          "games": 1,
+          "wins": 1
+        },
+        "Trundle": {
+          "games": 6,
+          "wins": 2
+        },
+        "Twisted Fate": {
+          "games": 1,
+          "wins": 0
+        },
+        "Varus": {
+          "games": 11,
+          "wins": 8
+        },
+        "Vi": {
+          "games": 12,
+          "wins": 4
+        },
+        "Viego": {
+          "games": 4,
+          "wins": 1
+        },
+        "Viktor": {
+          "games": 8,
+          "wins": 3
+        },
+        "Volibear": {
+          "games": 1,
+          "wins": 1
+        },
+        "Wukong": {
+          "games": 9,
+          "wins": 7
+        },
+        "Xayah": {
+          "games": 9,
+          "wins": 7
+        },
+        "Xin Zhao": {
+          "games": 18,
+          "wins": 8
+        },
+        "Yone": {
+          "games": 6,
+          "wins": 4
+        },
+        "Yorick": {
+          "games": 4,
+          "wins": 0
+        },
+        "Yunara": {
+          "games": 7,
+          "wins": 3
+        },
+        "Zaahen": {
+          "games": 3,
+          "wins": 3
+        },
+        "Zeri": {
+          "games": 2,
+          "wins": 0
+        },
+        "Ziggs": {
+          "games": 11,
+          "wins": 6
+        },
+        "Zyra": {
+          "games": 2,
+          "wins": 1
+        }
+      },
+      "bans": {
+        "Yone": 47,
+        "Varus": 27,
+        "Gwen": 26,
+        "Vi": 22,
+        "Jayce": 21,
+        "Ambessa": 19,
+        "Orianna": 18,
+        "Cassiopeia": 17,
+        "Bard": 16,
+        "Poppy": 15,
+        "Nautilus": 14,
+        "Sylas": 13,
+        "Ezreal": 13,
+        "Akali": 12,
+        "Jarvan IV": 12,
+        "Karma": 11,
+        "Skarner": 10,
+        "Naafiri": 10,
+        "Nocturne": 10,
+        "Pantheon": 10,
+        "Azir": 9,
+        "Neeko": 8,
+        "Aurora": 8,
+        "Rumble": 8,
+        "Kalista": 7,
+        "Xin Zhao": 7,
+        "Senna": 7,
+        "Annie": 7,
+        "Alistar": 6,
+        "Gnar": 6,
+        "Ryze": 6,
+        "Lulu": 6,
+        "Braum": 5,
+        "Zyra": 5,
+        "K'Sante": 5,
+        "Sion": 5,
+        "Renekton": 5,
+        "Ziggs": 5,
+        "Trundle": 5,
+        "Camille": 4,
+        "Caitlyn": 4,
+        "Miss Fortune": 4,
+        "Olaf": 4,
+        "Anivia": 4,
+        "Ivern": 3,
+        "Leona": 3,
+        "Viktor": 3,
+        "Sejuani": 3,
+        "Rakan": 3,
+        "Jhin": 3,
+        "Xayah": 3,
+        "Ahri": 3,
+        "Malphite": 3,
+        "Seraphine": 3,
+        "Shen": 3,
+        "Nasus": 3,
+        "Rell": 2,
+        "Kai'Sa": 2,
+        "Elise": 2,
+        "Renata Glasc": 2,
+        "Galio": 2,
+        "Sett": 2,
+        "Corki": 2,
+        "Dr. Mundo": 2,
+        "Aatrox": 2,
+        "Yunara": 2,
+        "Ornn": 2,
+        "Wukong": 2,
+        "Vayne": 2,
+        "Twisted Fate": 2,
+        "Jax": 1,
+        "Viego": 1,
+        "Swain": 1,
+        "Gragas": 1,
+        "Kindred": 1,
+        "Tahm Kench": 1,
+        "Syndra": 1,
+        "Ashe": 1,
+        "Aphelios": 1,
+        "LeBlanc": 1,
+        "Yorick": 1,
+        "Mel": 1,
+        "Lucian": 1,
+        "Lux": 1,
+        "Shyvana": 1,
+        "Garen": 1,
+        "Locke": 1,
+        "Maokai": 1
+      },
+      "firstPicks": {
+        "Varus": 11,
+        "Rumble": 10,
+        "Vi": 8,
+        "Ezreal": 5,
+        "Taliyah": 5,
+        "Orianna": 5,
+        "Ryze": 5,
+        "Skarner": 4,
+        "Pantheon": 4,
+        "Seraphine": 4,
+        "Xin Zhao": 3,
+        "Azir": 3,
+        "Neeko": 3,
+        "Yunara": 3,
+        "Renekton": 3,
+        "Jarvan IV": 3,
+        "K'Sante": 2,
+        "Corki": 2,
+        "Ambessa": 2,
+        "Gwen": 2,
+        "Wukong": 2,
+        "Ashe": 2,
+        "Karma": 2,
+        "Annie": 2,
+        "Xayah": 2,
+        "Jayce": 1,
+        "Poppy": 1,
+        "Galio": 1,
+        "Sejuani": 1,
+        "Aurora": 1,
+        "Dr. Mundo": 1,
+        "Lulu": 1,
+        "Sion": 1,
+        "Ahri": 1,
+        "Akali": 1,
+        "Lucian": 1,
+        "Caitlyn": 1,
+        "Cassiopeia": 1,
+        "Locke": 1,
+        "Naafiri": 1,
+        "Lee Sin": 1
+      },
+      "picksByGame": {
+        "1": {
+          "Ahri": 1,
+          "Alistar": 5,
+          "Ambessa": 3,
+          "Annie": 1,
+          "Ashe": 6,
+          "Aurora": 4,
+          "Azir": 7,
+          "Cassiopeia": 2,
+          "Corki": 5,
+          "Draven": 1,
+          "Ezreal": 7,
+          "Galio": 3,
+          "Gangplank": 1,
+          "Gragas": 2,
+          "Gwen": 1,
+          "Jarvan IV": 4,
+          "Jax": 1,
+          "Jayce": 1,
+          "Jhin": 4,
+          "K'Sante": 3,
+          "Kai'Sa": 5,
+          "Kalista": 3,
+          "Karma": 1,
+          "Lee Sin": 2,
+          "Lillia": 1,
+          "Locke": 1,
+          "Lucian": 3,
+          "Maokai": 1,
+          "Milio": 1,
+          "Naafiri": 5,
+          "Nami": 3,
+          "Nautilus": 5,
+          "Neeko": 6,
+          "Orianna": 5,
+          "Ornn": 4,
+          "Pantheon": 7,
+          "Poppy": 4,
+          "Qiyana": 1,
+          "Rakan": 5,
+          "Rell": 4,
+          "Renata Glasc": 6,
+          "Renekton": 4,
+          "Rumble": 12,
+          "Ryze": 5,
+          "Sejuani": 1,
+          "Senna": 1,
+          "Seraphine": 5,
+          "Shen": 1,
+          "Sion": 10,
+          "Skarner": 4,
+          "Taliyah": 10,
+          "Trundle": 5,
+          "Varus": 6,
+          "Vi": 3,
+          "Viktor": 1,
+          "Wukong": 5,
+          "Xayah": 3,
+          "Xin Zhao": 8,
+          "Yone": 3,
+          "Yunara": 2,
+          "Zaahen": 1,
+          "Ziggs": 5
+        },
+        "2": {
+          "Aatrox": 1,
+          "Ahri": 3,
+          "Alistar": 3,
+          "Ambessa": 1,
+          "Annie": 4,
+          "Aphelios": 1,
+          "Aurora": 1,
+          "Azir": 4,
+          "Bard": 3,
+          "Blitzcrank": 1,
+          "Braum": 1,
+          "Caitlyn": 4,
+          "Camille": 1,
+          "Cassiopeia": 2,
+          "Corki": 4,
+          "Ezreal": 5,
+          "Galio": 3,
+          "Gnar": 3,
+          "Gragas": 2,
+          "Gwen": 2,
+          "Jarvan IV": 3,
+          "Jax": 1,
+          "Jayce": 2,
+          "Jhin": 2,
+          "Kai'Sa": 5,
+          "Kalista": 2,
+          "Karma": 3,
+          "LeBlanc": 1,
+          "Lee Sin": 2,
+          "Lucian": 2,
+          "Lulu": 2,
+          "Milio": 2,
+          "Naafiri": 1,
+          "Nautilus": 3,
+          "Neeko": 6,
+          "Nocturne": 2,
+          "Orianna": 2,
+          "Ornn": 1,
+          "Pantheon": 4,
+          "Poppy": 2,
+          "Rakan": 6,
+          "Rell": 4,
+          "Renata Glasc": 2,
+          "Renekton": 8,
+          "Rumble": 6,
+          "Ryze": 4,
+          "Sejuani": 1,
+          "Shen": 1,
+          "Sion": 4,
+          "Skarner": 2,
+          "Smolder": 1,
+          "Sylas": 1,
+          "Syndra": 1,
+          "Tahm Kench": 1,
+          "Taliyah": 2,
+          "Trundle": 1,
+          "Varus": 3,
+          "Vi": 7,
+          "Viego": 2,
+          "Viktor": 2,
+          "Volibear": 1,
+          "Wukong": 2,
+          "Xayah": 2,
+          "Xin Zhao": 8,
+          "Yone": 3,
+          "Yorick": 2,
+          "Yunara": 4,
+          "Zaahen": 1,
+          "Zeri": 1,
+          "Ziggs": 4,
+          "Zyra": 1
+        },
+        "3": {
+          "Ahri": 2,
+          "Akali": 2,
+          "Alistar": 1,
+          "Ambessa": 1,
+          "Annie": 2,
+          "Aphelios": 2,
+          "Ashe": 1,
+          "Aurelion Sol": 1,
+          "Aurora": 1,
+          "Azir": 1,
+          "Bard": 2,
+          "Caitlyn": 1,
+          "Cassiopeia": 1,
+          "Ezreal": 2,
+          "Galio": 1,
+          "Gangplank": 1,
+          "Gnar": 2,
+          "Hwei": 1,
+          "Jarvan IV": 3,
+          "Jax": 3,
+          "Jayce": 1,
+          "Jhin": 1,
+          "Jinx": 1,
+          "K'Sante": 2,
+          "Kai'Sa": 3,
+          "Karma": 1,
+          "Lee Sin": 2,
+          "Leona": 2,
+          "Lillia": 1,
+          "Lucian": 1,
+          "Lulu": 1,
+          "Mel": 1,
+          "Naafiri": 2,
+          "Nami": 1,
+          "Nautilus": 3,
+          "Neeko": 2,
+          "Nocturne": 1,
+          "Pantheon": 3,
+          "Poppy": 1,
+          "Rakan": 4,
+          "Rell": 4,
+          "Renekton": 5,
+          "Rumble": 1,
+          "Ryze": 2,
+          "Sejuani": 1,
+          "Senna": 1,
+          "Seraphine": 1,
+          "Shen": 2,
+          "Shyvana": 1,
+          "Sion": 2,
+          "Sivir": 1,
+          "Skarner": 1,
+          "Taliyah": 2,
+          "Thresh": 1,
+          "Twisted Fate": 1,
+          "Varus": 2,
+          "Vi": 2,
+          "Viego": 1,
+          "Viktor": 4,
+          "Wukong": 2,
+          "Xayah": 4,
+          "Xin Zhao": 2,
+          "Yorick": 2,
+          "Yunara": 1,
+          "Zaahen": 1,
+          "Zeri": 1,
+          "Ziggs": 1,
+          "Zyra": 1
+        },
+        "4": {
+          "Ambessa": 1,
+          "Aphelios": 1,
+          "Ashe": 1,
+          "Camille": 1,
+          "Corki": 1,
+          "Dr. Mundo": 1,
+          "Ezreal": 1,
+          "Galio": 1,
+          "K'Sante": 1,
+          "Leona": 1,
+          "Lissandra": 1,
+          "Lucian": 2,
+          "Lulu": 1,
+          "Milio": 1,
+          "Naafiri": 2,
+          "Nami": 1,
+          "Orianna": 1,
+          "Ornn": 1,
+          "Pantheon": 1,
+          "Rakan": 1,
+          "Renekton": 1,
+          "Sejuani": 1,
+          "Seraphine": 1,
+          "Sylas": 1,
+          "Tristana": 1,
+          "Viego": 1,
+          "Viktor": 1,
+          "Ziggs": 1
+        },
+        "5": {
+          "Annie": 1,
+          "Aphelios": 1,
+          "Jax": 1,
+          "Rek'Sai": 1,
+          "Sona": 1
+        }
+      },
+      "objectives": {
+        "firstBlood": {
+          "taken": 62,
+          "games": 113
+        },
+        "firstDragon": {
+          "taken": 56,
+          "games": 113
+        },
+        "firstHerald": {
+          "taken": 75,
+          "games": 113
+        },
+        "firstBaron": {
+          "taken": 67,
+          "games": 113
+        },
+        "firstTower": {
+          "taken": 76,
+          "games": 113
+        }
+      }
+    },
+    "54198": {
+      "id": "54198",
+      "name": "LYON",
+      "league": "LCS",
+      "series": 37,
+      "games": 94,
+      "wins": 53,
+      "picks": {
+        "Aatrox": {
+          "games": 5,
+          "wins": 2
+        },
+        "Ahri": {
+          "games": 9,
+          "wins": 3
+        },
+        "Akali": {
+          "games": 7,
+          "wins": 5
+        },
+        "Alistar": {
+          "games": 7,
+          "wins": 3
+        },
+        "Ambessa": {
+          "games": 5,
+          "wins": 2
+        },
+        "Anivia": {
+          "games": 4,
+          "wins": 3
+        },
+        "Annie": {
+          "games": 2,
+          "wins": 0
+        },
+        "Aphelios": {
+          "games": 4,
+          "wins": 2
+        },
+        "Ashe": {
+          "games": 6,
+          "wins": 5
+        },
+        "Aurora": {
+          "games": 8,
+          "wins": 5
+        },
+        "Azir": {
+          "games": 11,
+          "wins": 5
+        },
+        "Bard": {
+          "games": 6,
+          "wins": 4
+        },
+        "Braum": {
+          "games": 5,
+          "wins": 4
+        },
+        "Caitlyn": {
+          "games": 4,
+          "wins": 4
+        },
+        "Camille": {
+          "games": 1,
+          "wins": 0
+        },
+        "Cassiopeia": {
+          "games": 3,
+          "wins": 1
+        },
+        "Corki": {
+          "games": 7,
+          "wins": 3
+        },
+        "Dr. Mundo": {
+          "games": 1,
+          "wins": 1
+        },
+        "Ezreal": {
+          "games": 7,
+          "wins": 5
+        },
+        "Galio": {
+          "games": 4,
+          "wins": 2
+        },
+        "Garen": {
+          "games": 1,
+          "wins": 1
+        },
+        "Gnar": {
+          "games": 7,
+          "wins": 4
+        },
+        "Gragas": {
+          "games": 1,
+          "wins": 0
+        },
+        "Gwen": {
+          "games": 4,
+          "wins": 0
+        },
+        "Irelia": {
+          "games": 1,
+          "wins": 1
+        },
+        "Jarvan IV": {
+          "games": 5,
+          "wins": 4
+        },
+        "Jax": {
+          "games": 1,
+          "wins": 1
+        },
+        "Jayce": {
+          "games": 7,
+          "wins": 4
+        },
+        "Jhin": {
+          "games": 7,
+          "wins": 5
+        },
+        "Jinx": {
+          "games": 4,
+          "wins": 3
+        },
+        "K'Sante": {
+          "games": 8,
+          "wins": 4
+        },
+        "Kai'Sa": {
+          "games": 5,
+          "wins": 2
+        },
+        "Kalista": {
+          "games": 3,
+          "wins": 2
+        },
+        "Karma": {
+          "games": 6,
+          "wins": 3
+        },
+        "Kennen": {
+          "games": 1,
+          "wins": 0
+        },
+        "Kha'Zix": {
+          "games": 1,
+          "wins": 1
+        },
+        "LeBlanc": {
+          "games": 3,
+          "wins": 3
+        },
+        "Lee Sin": {
+          "games": 1,
+          "wins": 1
+        },
+        "Leona": {
+          "games": 3,
+          "wins": 2
+        },
+        "Lillia": {
+          "games": 1,
+          "wins": 0
+        },
+        "Locke": {
+          "games": 2,
+          "wins": 1
+        },
+        "Lucian": {
+          "games": 6,
+          "wins": 2
+        },
+        "Lulu": {
+          "games": 11,
+          "wins": 7
+        },
+        "Lux": {
+          "games": 1,
+          "wins": 1
+        },
+        "Malphite": {
+          "games": 4,
+          "wins": 3
+        },
+        "Maokai": {
+          "games": 4,
+          "wins": 3
+        },
+        "Milio": {
+          "games": 6,
+          "wins": 2
+        },
+        "Miss Fortune": {
+          "games": 4,
+          "wins": 1
+        },
+        "Naafiri": {
+          "games": 4,
+          "wins": 2
+        },
+        "Nami": {
+          "games": 3,
+          "wins": 2
+        },
+        "Nautilus": {
+          "games": 10,
+          "wins": 5
+        },
+        "Neeko": {
+          "games": 8,
+          "wins": 5
+        },
+        "Nocturne": {
+          "games": 9,
+          "wins": 4
+        },
+        "Orianna": {
+          "games": 6,
+          "wins": 2
+        },
+        "Ornn": {
+          "games": 4,
+          "wins": 2
+        },
+        "Pantheon": {
+          "games": 4,
+          "wins": 3
+        },
+        "Poppy": {
+          "games": 6,
+          "wins": 4
+        },
+        "Qiyana": {
+          "games": 1,
+          "wins": 1
+        },
+        "Rakan": {
+          "games": 6,
+          "wins": 1
+        },
+        "Rell": {
+          "games": 9,
+          "wins": 5
+        },
+        "Renata Glasc": {
+          "games": 5,
+          "wins": 3
+        },
+        "Renekton": {
+          "games": 10,
+          "wins": 6
+        },
+        "Rumble": {
+          "games": 16,
+          "wins": 11
+        },
+        "Ryze": {
+          "games": 12,
+          "wins": 8
+        },
+        "Sejuani": {
+          "games": 7,
+          "wins": 5
+        },
+        "Senna": {
+          "games": 3,
+          "wins": 3
+        },
+        "Seraphine": {
+          "games": 4,
+          "wins": 3
+        },
+        "Shen": {
+          "games": 1,
+          "wins": 1
+        },
+        "Sion": {
+          "games": 9,
+          "wins": 5
+        },
+        "Sivir": {
+          "games": 6,
+          "wins": 2
+        },
+        "Skarner": {
+          "games": 5,
+          "wins": 3
+        },
+        "Smolder": {
+          "games": 1,
+          "wins": 0
+        },
+        "Sylas": {
+          "games": 8,
+          "wins": 5
+        },
+        "Syndra": {
+          "games": 1,
+          "wins": 0
+        },
+        "Taliyah": {
+          "games": 5,
+          "wins": 3
+        },
+        "Trundle": {
+          "games": 8,
+          "wins": 5
+        },
+        "Twisted Fate": {
+          "games": 1,
+          "wins": 1
+        },
+        "Urgot": {
+          "games": 1,
+          "wins": 0
+        },
+        "Varus": {
+          "games": 13,
+          "wins": 8
+        },
+        "Vayne": {
+          "games": 2,
+          "wins": 2
+        },
+        "Vi": {
+          "games": 11,
+          "wins": 4
+        },
+        "Viego": {
+          "games": 1,
+          "wins": 0
+        },
+        "Viktor": {
+          "games": 3,
+          "wins": 1
+        },
+        "Wukong": {
+          "games": 11,
+          "wins": 6
+        },
+        "Xayah": {
+          "games": 3,
+          "wins": 2
+        },
+        "Xerath": {
+          "games": 1,
+          "wins": 0
+        },
+        "Xin Zhao": {
+          "games": 15,
+          "wins": 7
+        },
+        "Yone": {
+          "games": 7,
+          "wins": 7
+        },
+        "Yorick": {
+          "games": 1,
+          "wins": 0
+        },
+        "Yunara": {
+          "games": 11,
+          "wins": 7
+        },
+        "Zaahen": {
+          "games": 1,
+          "wins": 1
+        },
+        "Zeri": {
+          "games": 3,
+          "wins": 0
+        }
+      },
+      "bans": {
+        "Poppy": 20,
+        "Vi": 20,
+        "Pantheon": 20,
+        "Varus": 18,
+        "Ezreal": 16,
+        "Ambessa": 16,
+        "Ziggs": 16,
+        "Seraphine": 16,
+        "Karma": 14,
+        "Rumble": 14,
+        "Bard": 13,
+        "Gwen": 13,
+        "Nocturne": 13,
+        "Cassiopeia": 12,
+        "Jarvan IV": 11,
+        "Lee Sin": 11,
+        "Azir": 10,
+        "Naafiri": 10,
+        "Kalista": 8,
+        "Ryze": 8,
+        "Annie": 8,
+        "Orianna": 8,
+        "Jayce": 7,
+        "Jhin": 7,
+        "Yone": 7,
+        "Neeko": 7,
+        "Nautilus": 7,
+        "Alistar": 6,
+        "Sion": 6,
+        "Skarner": 5,
+        "Wukong": 5,
+        "Taliyah": 5,
+        "Caitlyn": 5,
+        "Rakan": 5,
+        "Gnar": 5,
+        "Xayah": 4,
+        "Galio": 4,
+        "Lucian": 4,
+        "Malphite": 4,
+        "Sylas": 4,
+        "Twisted Fate": 4,
+        "Akali": 4,
+        "Ivern": 3,
+        "Ashe": 3,
+        "Yorick": 3,
+        "Braum": 3,
+        "Viktor": 3,
+        "Blitzcrank": 3,
+        "Lulu": 3,
+        "Olaf": 3,
+        "Ornn": 3,
+        "K'Sante": 2,
+        "Corki": 2,
+        "Kai'Sa": 2,
+        "Zyra": 2,
+        "Miss Fortune": 2,
+        "Renata Glasc": 2,
+        "Renekton": 2,
+        "Sivir": 2,
+        "Nami": 2,
+        "Anivia": 2,
+        "Leona": 1,
+        "Sejuani": 1,
+        "Senna": 1,
+        "Viego": 1,
+        "Kindred": 1,
+        "Yunara": 1,
+        "Ahri": 1,
+        "Jax": 1,
+        "Dr. Mundo": 1,
+        "Volibear": 1,
+        "Trundle": 1,
+        "LeBlanc": 1,
+        "Aatrox": 1,
+        "Aphelios": 1,
+        "Aurora": 1,
+        "Xin Zhao": 1,
+        "Maokai": 1,
+        "Qiyana": 1,
+        "Locke": 1,
+        "Lissandra": 1
+      },
+      "firstPicks": {
+        "Rumble": 12,
+        "Varus": 11,
+        "Yunara": 6,
+        "Nocturne": 5,
+        "Azir": 5,
+        "Ryze": 5,
+        "Orianna": 3,
+        "Neeko": 3,
+        "Lucian": 3,
+        "Xin Zhao": 2,
+        "Renekton": 2,
+        "Naafiri": 2,
+        "Ambessa": 2,
+        "Wukong": 2,
+        "Sion": 2,
+        "Vi": 2,
+        "Ashe": 2,
+        "Ezreal": 2,
+        "Seraphine": 2,
+        "Karma": 2,
+        "K'Sante": 1,
+        "Jax": 1,
+        "Yone": 1,
+        "Zeri": 1,
+        "Jayce": 1,
+        "Trundle": 1,
+        "Aurora": 1,
+        "Corki": 1,
+        "Sivir": 1,
+        "Jarvan IV": 1,
+        "Pantheon": 1,
+        "Anivia": 1,
+        "Caitlyn": 1,
+        "Nami": 1,
+        "Bard": 1,
+        "Senna": 1,
+        "Lee Sin": 1,
+        "Gnar": 1,
+        "LeBlanc": 1
+      },
+      "picksByGame": {
+        "1": {
+          "Aatrox": 1,
+          "Ahri": 1,
+          "Akali": 2,
+          "Alistar": 4,
+          "Ambessa": 3,
+          "Anivia": 1,
+          "Ashe": 2,
+          "Aurora": 2,
+          "Azir": 10,
+          "Bard": 2,
+          "Braum": 1,
+          "Caitlyn": 1,
+          "Corki": 2,
+          "Ezreal": 6,
+          "Galio": 1,
+          "Gnar": 3,
+          "Gwen": 3,
+          "Jarvan IV": 3,
+          "Jax": 1,
+          "Jayce": 2,
+          "Jhin": 2,
+          "K'Sante": 4,
+          "Kai'Sa": 3,
+          "Kalista": 1,
+          "Karma": 5,
+          "Leona": 1,
+          "Locke": 2,
+          "Lucian": 4,
+          "Lulu": 3,
+          "Maokai": 2,
+          "Milio": 4,
+          "Miss Fortune": 1,
+          "Naafiri": 1,
+          "Nautilus": 2,
+          "Neeko": 5,
+          "Nocturne": 7,
+          "Orianna": 5,
+          "Ornn": 2,
+          "Pantheon": 1,
+          "Rakan": 2,
+          "Rell": 5,
+          "Renata Glasc": 1,
+          "Renekton": 4,
+          "Rumble": 6,
+          "Ryze": 5,
+          "Sejuani": 2,
+          "Seraphine": 1,
+          "Shen": 1,
+          "Sion": 4,
+          "Sivir": 1,
+          "Skarner": 2,
+          "Sylas": 1,
+          "Syndra": 1,
+          "Taliyah": 2,
+          "Trundle": 2,
+          "Twisted Fate": 1,
+          "Varus": 7,
+          "Vi": 3,
+          "Wukong": 5,
+          "Xayah": 3,
+          "Xerath": 1,
+          "Xin Zhao": 11,
+          "Yone": 3,
+          "Yunara": 4,
+          "Zeri": 1
+        },
+        "2": {
+          "Aatrox": 3,
+          "Ahri": 6,
+          "Akali": 2,
+          "Alistar": 1,
+          "Ambessa": 2,
+          "Anivia": 2,
+          "Annie": 1,
+          "Aphelios": 4,
+          "Ashe": 1,
+          "Aurora": 2,
+          "Bard": 2,
+          "Braum": 3,
+          "Caitlyn": 2,
+          "Corki": 3,
+          "Galio": 1,
+          "Gnar": 2,
+          "Gragas": 1,
+          "Jarvan IV": 1,
+          "Jayce": 2,
+          "Jhin": 4,
+          "Jinx": 1,
+          "K'Sante": 3,
+          "Kai'Sa": 1,
+          "Kalista": 2,
+          "Kennen": 1,
+          "Kha'Zix": 1,
+          "LeBlanc": 2,
+          "Lee Sin": 1,
+          "Lucian": 2,
+          "Lulu": 5,
+          "Lux": 1,
+          "Malphite": 3,
+          "Maokai": 2,
+          "Milio": 2,
+          "Miss Fortune": 2,
+          "Naafiri": 1,
+          "Nautilus": 6,
+          "Neeko": 3,
+          "Pantheon": 2,
+          "Poppy": 3,
+          "Rakan": 1,
+          "Rell": 1,
+          "Renata Glasc": 3,
+          "Renekton": 3,
+          "Rumble": 9,
+          "Ryze": 5,
+          "Sejuani": 4,
+          "Senna": 2,
+          "Sion": 1,
+          "Sivir": 1,
+          "Skarner": 2,
+          "Sylas": 3,
+          "Taliyah": 1,
+          "Trundle": 2,
+          "Varus": 4,
+          "Vi": 7,
+          "Viktor": 1,
+          "Wukong": 2,
+          "Xin Zhao": 1,
+          "Yone": 4,
+          "Yunara": 4
+        },
+        "3": {
+          "Ahri": 1,
+          "Akali": 2,
+          "Alistar": 1,
+          "Anivia": 1,
+          "Annie": 1,
+          "Ashe": 3,
+          "Aurora": 4,
+          "Bard": 1,
+          "Braum": 1,
+          "Caitlyn": 1,
+          "Cassiopeia": 1,
+          "Corki": 2,
+          "Galio": 2,
+          "Gwen": 1,
+          "Irelia": 1,
+          "Jayce": 3,
+          "Jhin": 1,
+          "Jinx": 1,
+          "K'Sante": 1,
+          "LeBlanc": 1,
+          "Leona": 1,
+          "Lillia": 1,
+          "Lulu": 2,
+          "Malphite": 1,
+          "Miss Fortune": 1,
+          "Naafiri": 2,
+          "Nami": 2,
+          "Nautilus": 2,
+          "Nocturne": 2,
+          "Orianna": 1,
+          "Poppy": 1,
+          "Qiyana": 1,
+          "Rakan": 3,
+          "Rell": 2,
+          "Renata Glasc": 1,
+          "Renekton": 3,
+          "Rumble": 1,
+          "Ryze": 1,
+          "Sejuani": 1,
+          "Senna": 1,
+          "Seraphine": 3,
+          "Sion": 3,
+          "Sivir": 2,
+          "Sylas": 3,
+          "Taliyah": 1,
+          "Trundle": 2,
+          "Urgot": 1,
+          "Varus": 2,
+          "Vayne": 1,
+          "Vi": 1,
+          "Viego": 1,
+          "Viktor": 2,
+          "Wukong": 4,
+          "Xin Zhao": 3,
+          "Yorick": 1,
+          "Yunara": 2,
+          "Zaahen": 1,
+          "Zeri": 2
+        },
+        "4": {
+          "Aatrox": 1,
+          "Ahri": 1,
+          "Akali": 1,
+          "Alistar": 1,
+          "Azir": 1,
+          "Camille": 1,
+          "Cassiopeia": 2,
+          "Dr. Mundo": 1,
+          "Ezreal": 1,
+          "Garen": 1,
+          "Gnar": 2,
+          "Jarvan IV": 1,
+          "Jinx": 1,
+          "Kai'Sa": 1,
+          "Karma": 1,
+          "Leona": 1,
+          "Lulu": 1,
+          "Nami": 1,
+          "Ornn": 2,
+          "Pantheon": 1,
+          "Poppy": 1,
+          "Rell": 1,
+          "Ryze": 1,
+          "Sion": 1,
+          "Sivir": 2,
+          "Skarner": 1,
+          "Smolder": 1,
+          "Sylas": 1,
+          "Trundle": 1,
+          "Vayne": 1,
+          "Yunara": 1
+        },
+        "5": {
+          "Bard": 1,
+          "Jinx": 1,
+          "Poppy": 1,
+          "Taliyah": 1,
+          "Trundle": 1
+        }
+      },
+      "objectives": {
+        "firstBlood": {
+          "taken": 57,
+          "games": 94
+        },
+        "firstDragon": {
+          "taken": 45,
+          "games": 94
+        },
+        "firstHerald": {
+          "taken": 36,
+          "games": 94
+        },
+        "firstBaron": {
+          "taken": 44,
+          "games": 94
+        },
+        "firstTower": {
+          "taken": 45,
+          "games": 94
+        }
+      }
+    },
+    "52416": {
+      "id": "52416",
+      "name": "Disguised",
+      "league": "LCS",
+      "series": 35,
+      "games": 85,
+      "wins": 32,
+      "picks": {
+        "Aatrox": {
+          "games": 4,
+          "wins": 1
+        },
+        "Ahri": {
+          "games": 3,
+          "wins": 0
+        },
+        "Akali": {
+          "games": 7,
+          "wins": 5
+        },
+        "Alistar": {
+          "games": 6,
+          "wins": 2
+        },
+        "Ambessa": {
+          "games": 8,
+          "wins": 5
+        },
+        "Anivia": {
+          "games": 5,
+          "wins": 1
+        },
+        "Annie": {
+          "games": 1,
+          "wins": 0
+        },
+        "Aphelios": {
+          "games": 4,
+          "wins": 1
+        },
+        "Ashe": {
+          "games": 4,
+          "wins": 1
+        },
+        "Aurora": {
+          "games": 8,
+          "wins": 3
+        },
+        "Azir": {
+          "games": 11,
+          "wins": 2
+        },
+        "Bard": {
+          "games": 11,
+          "wins": 5
+        },
+        "Blitzcrank": {
+          "games": 3,
+          "wins": 1
+        },
+        "Braum": {
+          "games": 2,
+          "wins": 1
+        },
+        "Caitlyn": {
+          "games": 4,
+          "wins": 1
+        },
+        "Camille": {
+          "games": 1,
+          "wins": 0
+        },
+        "Cassiopeia": {
+          "games": 3,
+          "wins": 1
+        },
+        "Cho'Gath": {
+          "games": 1,
+          "wins": 1
+        },
+        "Corki": {
+          "games": 8,
+          "wins": 0
+        },
+        "Diana": {
+          "games": 1,
+          "wins": 0
+        },
+        "Dr. Mundo": {
+          "games": 4,
+          "wins": 2
+        },
+        "Elise": {
+          "games": 1,
+          "wins": 0
+        },
+        "Ezreal": {
+          "games": 10,
+          "wins": 4
+        },
+        "Galio": {
+          "games": 7,
+          "wins": 3
+        },
+        "Gnar": {
+          "games": 3,
+          "wins": 1
+        },
+        "Gwen": {
+          "games": 4,
+          "wins": 2
+        },
+        "Hwei": {
+          "games": 1,
+          "wins": 0
+        },
+        "Ivern": {
+          "games": 2,
+          "wins": 2
+        },
+        "Jarvan IV": {
+          "games": 3,
+          "wins": 2
+        },
+        "Jax": {
+          "games": 4,
+          "wins": 1
+        },
+        "Jayce": {
+          "games": 12,
+          "wins": 5
+        },
+        "Jhin": {
+          "games": 3,
+          "wins": 1
+        },
+        "Jinx": {
+          "games": 2,
+          "wins": 1
+        },
+        "K'Sante": {
+          "games": 6,
+          "wins": 2
+        },
+        "Kai'Sa": {
+          "games": 9,
+          "wins": 3
+        },
+        "Karma": {
+          "games": 4,
+          "wins": 3
+        },
+        "Lee Sin": {
+          "games": 3,
+          "wins": 2
+        },
+        "Leona": {
+          "games": 5,
+          "wins": 0
+        },
+        "Lissandra": {
+          "games": 1,
+          "wins": 1
+        },
+        "Locke": {
+          "games": 1,
+          "wins": 1
+        },
+        "Lucian": {
+          "games": 8,
+          "wins": 5
+        },
+        "Lulu": {
+          "games": 4,
+          "wins": 3
+        },
+        "Malzahar": {
+          "games": 1,
+          "wins": 0
+        },
+        "Maokai": {
+          "games": 1,
+          "wins": 0
+        },
+        "Milio": {
+          "games": 5,
+          "wins": 3
+        },
+        "Miss Fortune": {
+          "games": 6,
+          "wins": 1
+        },
+        "Naafiri": {
+          "games": 5,
+          "wins": 3
+        },
+        "Nami": {
+          "games": 8,
+          "wins": 2
+        },
+        "Nasus": {
+          "games": 1,
+          "wins": 1
+        },
+        "Nautilus": {
+          "games": 6,
+          "wins": 2
+        },
+        "Neeko": {
+          "games": 6,
+          "wins": 3
+        },
+        "Nidalee": {
+          "games": 1,
+          "wins": 0
+        },
+        "Nocturne": {
+          "games": 4,
+          "wins": 1
+        },
+        "Olaf": {
+          "games": 3,
+          "wins": 2
+        },
+        "Orianna": {
+          "games": 3,
+          "wins": 1
+        },
+        "Pantheon": {
+          "games": 11,
+          "wins": 3
+        },
+        "Poppy": {
+          "games": 3,
+          "wins": 2
+        },
+        "Rakan": {
+          "games": 7,
+          "wins": 1
+        },
+        "Rek'Sai": {
+          "games": 1,
+          "wins": 1
+        },
+        "Rell": {
+          "games": 6,
+          "wins": 3
+        },
+        "Renekton": {
+          "games": 5,
+          "wins": 0
+        },
+        "Rumble": {
+          "games": 14,
+          "wins": 7
+        },
+        "Ryze": {
+          "games": 11,
+          "wins": 2
+        },
+        "Sejuani": {
+          "games": 8,
+          "wins": 2
+        },
+        "Senna": {
+          "games": 1,
+          "wins": 1
+        },
+        "Seraphine": {
+          "games": 2,
+          "wins": 1
+        },
+        "Shen": {
+          "games": 2,
+          "wins": 1
+        },
+        "Sion": {
+          "games": 7,
+          "wins": 3
+        },
+        "Sivir": {
+          "games": 3,
+          "wins": 1
+        },
+        "Skarner": {
+          "games": 6,
+          "wins": 1
+        },
+        "Smolder": {
+          "games": 1,
+          "wins": 1
+        },
+        "Sylas": {
+          "games": 2,
+          "wins": 2
+        },
+        "Syndra": {
+          "games": 2,
+          "wins": 1
+        },
+        "Taliyah": {
+          "games": 11,
+          "wins": 4
+        },
+        "Thresh": {
+          "games": 2,
+          "wins": 0
+        },
+        "Tristana": {
+          "games": 2,
+          "wins": 0
+        },
+        "Trundle": {
+          "games": 2,
+          "wins": 1
+        },
+        "Twisted Fate": {
+          "games": 1,
+          "wins": 0
+        },
+        "Udyr": {
+          "games": 1,
+          "wins": 0
+        },
+        "Varus": {
+          "games": 8,
+          "wins": 4
+        },
+        "Vayne": {
+          "games": 3,
+          "wins": 2
+        },
+        "Vi": {
+          "games": 10,
+          "wins": 3
+        },
+        "Viktor": {
+          "games": 6,
+          "wins": 2
+        },
+        "Vladimir": {
+          "games": 1,
+          "wins": 0
+        },
+        "Wukong": {
+          "games": 11,
+          "wins": 3
+        },
+        "Xayah": {
+          "games": 2,
+          "wins": 0
+        },
+        "Xin Zhao": {
+          "games": 11,
+          "wins": 4
+        },
+        "Yone": {
+          "games": 6,
+          "wins": 3
+        },
+        "Yorick": {
+          "games": 3,
+          "wins": 0
+        },
+        "Yunara": {
+          "games": 7,
+          "wins": 5
+        },
+        "Ziggs": {
+          "games": 4,
+          "wins": 2
+        }
+      },
+      "bans": {
+        "Varus": 23,
+        "Jarvan IV": 18,
+        "Vi": 17,
+        "Nocturne": 14,
+        "Pantheon": 14,
+        "Yone": 13,
+        "Rumble": 13,
+        "Kalista": 12,
+        "Poppy": 12,
+        "Taliyah": 12,
+        "Gwen": 12,
+        "Cassiopeia": 11,
+        "Karma": 10,
+        "Lucian": 10,
+        "Jayce": 10,
+        "Azir": 10,
+        "Akali": 8,
+        "Aurora": 8,
+        "Rakan": 8,
+        "Xin Zhao": 8,
+        "Neeko": 8,
+        "Ezreal": 7,
+        "Nautilus": 7,
+        "Alistar": 7,
+        "Yunara": 7,
+        "Viktor": 7,
+        "Lulu": 7,
+        "Ziggs": 6,
+        "Renekton": 6,
+        "Annie": 6,
+        "Orianna": 6,
+        "Miss Fortune": 5,
+        "Bard": 5,
+        "Gnar": 5,
+        "Ambessa": 5,
+        "Syndra": 5,
+        "Qiyana": 5,
+        "Yorick": 5,
+        "Naafiri": 4,
+        "Kai'Sa": 4,
+        "Sejuani": 4,
+        "Lee Sin": 4,
+        "K'Sante": 4,
+        "Corki": 3,
+        "Braum": 3,
+        "Anivia": 3,
+        "Seraphine": 3,
+        "Caitlyn": 3,
+        "Tristana": 2,
+        "Galio": 2,
+        "Jhin": 2,
+        "Trundle": 2,
+        "Sivir": 2,
+        "Dr. Mundo": 2,
+        "Xayah": 2,
+        "Wukong": 2,
+        "Sion": 2,
+        "Riven": 1,
+        "Skarner": 1,
+        "Sett": 1,
+        "Rell": 1,
+        "Senna": 1,
+        "Thresh": 1,
+        "Nami": 1,
+        "Blitzcrank": 1,
+        "Aphelios": 1,
+        "Ashe": 1,
+        "LeBlanc": 1,
+        "Irelia": 1,
+        "Ryze": 1,
+        "Shen": 1,
+        "Camille": 1,
+        "Locke": 1,
+        "Cho'Gath": 1,
+        "Ornn": 1,
+        "Yasuo": 1,
+        "Vayne": 1
+      },
+      "firstPicks": {
+        "Rumble": 9,
+        "Azir": 7,
+        "Vi": 5,
+        "Aurora": 4,
+        "Ryze": 4,
+        "Jayce": 3,
+        "Gwen": 3,
+        "Xin Zhao": 3,
+        "Taliyah": 3,
+        "Varus": 3,
+        "Viktor": 3,
+        "Sion": 3,
+        "Nocturne": 3,
+        "Ashe": 2,
+        "Ezreal": 2,
+        "Wukong": 2,
+        "Yunara": 2,
+        "Pantheon": 2,
+        "Syndra": 2,
+        "Lucian": 2,
+        "Yone": 1,
+        "Sejuani": 1,
+        "Rakan": 1,
+        "Renekton": 1,
+        "Ambessa": 1,
+        "Aphelios": 1,
+        "Nautilus": 1,
+        "Corki": 1,
+        "Orianna": 1,
+        "Anivia": 1,
+        "Akali": 1,
+        "Bard": 1,
+        "Ziggs": 1,
+        "Ahri": 1,
+        "Olaf": 1,
+        "Lee Sin": 1,
+        "Lulu": 1,
+        "Karma": 1
+      },
+      "picksByGame": {
+        "1": {
+          "Aatrox": 2,
+          "Akali": 4,
+          "Alistar": 4,
+          "Ambessa": 4,
+          "Ashe": 2,
+          "Aurora": 2,
+          "Azir": 8,
+          "Bard": 3,
+          "Caitlyn": 1,
+          "Camille": 1,
+          "Cassiopeia": 1,
+          "Corki": 5,
+          "Dr. Mundo": 1,
+          "Elise": 1,
+          "Ezreal": 6,
+          "Galio": 4,
+          "Gnar": 1,
+          "Gwen": 1,
+          "Ivern": 1,
+          "Jayce": 5,
+          "Jhin": 1,
+          "K'Sante": 1,
+          "Kai'Sa": 3,
+          "Karma": 3,
+          "Lee Sin": 1,
+          "Leona": 1,
+          "Lucian": 3,
+          "Lulu": 1,
+          "Milio": 3,
+          "Miss Fortune": 4,
+          "Naafiri": 1,
+          "Nami": 6,
+          "Nautilus": 2,
+          "Neeko": 4,
+          "Nocturne": 2,
+          "Olaf": 2,
+          "Orianna": 1,
+          "Pantheon": 8,
+          "Poppy": 1,
+          "Rakan": 3,
+          "Rell": 1,
+          "Renekton": 1,
+          "Rumble": 11,
+          "Ryze": 6,
+          "Sejuani": 5,
+          "Seraphine": 2,
+          "Sion": 2,
+          "Sivir": 1,
+          "Skarner": 4,
+          "Smolder": 1,
+          "Syndra": 1,
+          "Taliyah": 4,
+          "Tristana": 1,
+          "Varus": 5,
+          "Vi": 6,
+          "Viktor": 2,
+          "Vladimir": 1,
+          "Wukong": 4,
+          "Xin Zhao": 2,
+          "Yone": 2,
+          "Yorick": 1,
+          "Yunara": 2,
+          "Ziggs": 2
+        },
+        "2": {
+          "Aatrox": 1,
+          "Ahri": 1,
+          "Akali": 2,
+          "Alistar": 1,
+          "Ambessa": 4,
+          "Anivia": 3,
+          "Annie": 1,
+          "Aphelios": 2,
+          "Ashe": 2,
+          "Aurora": 5,
+          "Azir": 2,
+          "Bard": 5,
+          "Blitzcrank": 1,
+          "Braum": 1,
+          "Caitlyn": 3,
+          "Cassiopeia": 1,
+          "Corki": 2,
+          "Dr. Mundo": 1,
+          "Ezreal": 3,
+          "Galio": 2,
+          "Gnar": 1,
+          "Gwen": 1,
+          "Jarvan IV": 1,
+          "Jax": 1,
+          "Jayce": 5,
+          "Jhin": 1,
+          "Jinx": 1,
+          "K'Sante": 2,
+          "Kai'Sa": 6,
+          "Karma": 1,
+          "Leona": 4,
+          "Lissandra": 1,
+          "Locke": 1,
+          "Lucian": 2,
+          "Lulu": 1,
+          "Malzahar": 1,
+          "Milio": 2,
+          "Naafiri": 2,
+          "Nautilus": 1,
+          "Neeko": 1,
+          "Nidalee": 1,
+          "Nocturne": 2,
+          "Orianna": 1,
+          "Pantheon": 3,
+          "Poppy": 1,
+          "Rakan": 1,
+          "Rek'Sai": 1,
+          "Rell": 1,
+          "Renekton": 3,
+          "Rumble": 1,
+          "Ryze": 5,
+          "Sejuani": 2,
+          "Shen": 2,
+          "Sion": 2,
+          "Skarner": 1,
+          "Taliyah": 5,
+          "Thresh": 2,
+          "Twisted Fate": 1,
+          "Udyr": 1,
+          "Varus": 2,
+          "Vayne": 2,
+          "Vi": 4,
+          "Viktor": 1,
+          "Wukong": 6,
+          "Xin Zhao": 6,
+          "Yunara": 3,
+          "Ziggs": 1
+        },
+        "3": {
+          "Aatrox": 1,
+          "Akali": 1,
+          "Alistar": 1,
+          "Anivia": 2,
+          "Aphelios": 1,
+          "Aurora": 1,
+          "Azir": 1,
+          "Bard": 1,
+          "Blitzcrank": 1,
+          "Cho'Gath": 1,
+          "Diana": 1,
+          "Dr. Mundo": 1,
+          "Ezreal": 1,
+          "Galio": 1,
+          "Gwen": 1,
+          "Hwei": 1,
+          "Ivern": 1,
+          "Jarvan IV": 1,
+          "Jax": 1,
+          "Jayce": 2,
+          "Jinx": 1,
+          "K'Sante": 3,
+          "Lee Sin": 1,
+          "Lucian": 2,
+          "Lulu": 2,
+          "Maokai": 1,
+          "Miss Fortune": 1,
+          "Naafiri": 2,
+          "Nami": 1,
+          "Nasus": 1,
+          "Nautilus": 3,
+          "Neeko": 1,
+          "Olaf": 1,
+          "Orianna": 1,
+          "Poppy": 1,
+          "Rakan": 2,
+          "Rell": 4,
+          "Renekton": 1,
+          "Rumble": 1,
+          "Senna": 1,
+          "Sion": 3,
+          "Sivir": 1,
+          "Sylas": 1,
+          "Syndra": 1,
+          "Taliyah": 1,
+          "Trundle": 2,
+          "Varus": 1,
+          "Vayne": 1,
+          "Viktor": 2,
+          "Wukong": 1,
+          "Xayah": 2,
+          "Xin Zhao": 3,
+          "Yone": 4,
+          "Yorick": 1,
+          "Yunara": 2,
+          "Ziggs": 1
+        },
+        "4": {
+          "Ahri": 2,
+          "Aphelios": 1,
+          "Bard": 1,
+          "Blitzcrank": 1,
+          "Braum": 1,
+          "Corki": 1,
+          "Dr. Mundo": 1,
+          "Gwen": 1,
+          "Jax": 2,
+          "Jhin": 1,
+          "Lee Sin": 1,
+          "Lucian": 1,
+          "Nami": 1,
+          "Skarner": 1,
+          "Sylas": 1,
+          "Taliyah": 1,
+          "Viktor": 1,
+          "Yorick": 1
+        },
+        "5": {
+          "Bard": 1,
+          "Cassiopeia": 1,
+          "Gnar": 1,
+          "Jarvan IV": 1,
+          "Miss Fortune": 1,
+          "Rakan": 1,
+          "Rumble": 1,
+          "Sejuani": 1,
+          "Sivir": 1,
+          "Tristana": 1
+        }
+      },
+      "objectives": {
+        "firstBlood": {
+          "taken": 37,
+          "games": 85
+        },
+        "firstDragon": {
+          "taken": 45,
+          "games": 85
+        },
+        "firstHerald": {
+          "taken": 31,
+          "games": 85
+        },
+        "firstBaron": {
+          "taken": 32,
+          "games": 85
+        },
+        "firstTower": {
+          "taken": 41,
+          "games": 85
+        }
+      }
+    }
+  },
+  "globalChampionWinRates": {
+    "Aatrox": {
+      "games": 13,
+      "wins": 4,
+      "rate": 0.308
+    },
+    "Ahri": {
+      "games": 21,
+      "wins": 5,
+      "rate": 0.238
+    },
+    "Akali": {
+      "games": 21,
+      "wins": 15,
+      "rate": 0.714
+    },
+    "Alistar": {
+      "games": 39,
+      "wins": 22,
+      "rate": 0.564
+    },
+    "Ambessa": {
+      "games": 39,
+      "wins": 25,
+      "rate": 0.641
+    },
+    "Anivia": {
+      "games": 11,
+      "wins": 4,
+      "rate": 0.364
+    },
+    "Annie": {
+      "games": 19,
+      "wins": 9,
+      "rate": 0.474
+    },
+    "Aphelios": {
+      "games": 15,
+      "wins": 6,
+      "rate": 0.4
+    },
+    "Ashe": {
+      "games": 25,
+      "wins": 18,
+      "rate": 0.72
+    },
+    "Aurelion Sol": {
+      "games": 1,
+      "wins": 1,
+      "rate": 1.0
+    },
+    "Aurora": {
+      "games": 37,
+      "wins": 20,
+      "rate": 0.541
+    },
+    "Azir": {
+      "games": 47,
+      "wins": 23,
+      "rate": 0.489
+    },
+    "Bard": {
+      "games": 35,
+      "wins": 21,
+      "rate": 0.6
+    },
+    "Blitzcrank": {
+      "games": 5,
+      "wins": 1,
+      "rate": 0.2
+    },
+    "Braum": {
+      "games": 14,
+      "wins": 10,
+      "rate": 0.714
+    },
+    "Caitlyn": {
+      "games": 17,
+      "wins": 10,
+      "rate": 0.588
+    },
+    "Camille": {
+      "games": 9,
+      "wins": 5,
+      "rate": 0.556
+    },
+    "Cassiopeia": {
+      "games": 20,
+      "wins": 10,
+      "rate": 0.5
+    },
+    "Cho'Gath": {
+      "games": 1,
+      "wins": 1,
+      "rate": 1.0
+    },
+    "Corki": {
+      "games": 49,
+      "wins": 27,
+      "rate": 0.551
+    },
+    "Diana": {
+      "games": 1,
+      "wins": 0,
+      "rate": 0.0
+    },
+    "Dr. Mundo": {
+      "games": 6,
+      "wins": 3,
+      "rate": 0.5
+    },
+    "Draven": {
+      "games": 1,
+      "wins": 1,
+      "rate": 1.0
+    },
+    "Elise": {
+      "games": 1,
+      "wins": 0,
+      "rate": 0.0
+    },
+    "Ezreal": {
+      "games": 54,
+      "wins": 31,
+      "rate": 0.574
+    },
+    "Galio": {
+      "games": 25,
+      "wins": 13,
+      "rate": 0.52
+    },
+    "Gangplank": {
+      "games": 2,
+      "wins": 1,
+      "rate": 0.5
+    },
+    "Garen": {
+      "games": 1,
+      "wins": 1,
+      "rate": 1.0
+    },
+    "Gnar": {
+      "games": 35,
+      "wins": 23,
+      "rate": 0.657
+    },
+    "Gragas": {
+      "games": 5,
+      "wins": 1,
+      "rate": 0.2
+    },
+    "Gwen": {
+      "games": 18,
+      "wins": 8,
+      "rate": 0.444
+    },
+    "Hwei": {
+      "games": 7,
+      "wins": 3,
+      "rate": 0.429
+    },
+    "Irelia": {
+      "games": 1,
+      "wins": 1,
+      "rate": 1.0
+    },
+    "Ivern": {
+      "games": 2,
+      "wins": 2,
+      "rate": 1.0
+    },
+    "Jarvan IV": {
+      "games": 30,
+      "wins": 18,
+      "rate": 0.6
+    },
+    "Jax": {
+      "games": 12,
+      "wins": 5,
+      "rate": 0.417
+    },
+    "Jayce": {
+      "games": 28,
+      "wins": 14,
+      "rate": 0.5
+    },
+    "Jhin": {
+      "games": 27,
+      "wins": 14,
+      "rate": 0.519
+    },
+    "Jinx": {
+      "games": 7,
+      "wins": 4,
+      "rate": 0.571
+    },
+    "K'Sante": {
+      "games": 34,
+      "wins": 17,
+      "rate": 0.5
+    },
+    "Kai'Sa": {
+      "games": 31,
+      "wins": 16,
+      "rate": 0.516
+    },
+    "Kalista": {
+      "games": 14,
+      "wins": 9,
+      "rate": 0.643
+    },
+    "Karma": {
+      "games": 24,
+      "wins": 13,
+      "rate": 0.542
+    },
+    "Kennen": {
+      "games": 2,
+      "wins": 1,
+      "rate": 0.5
+    },
+    "Kha'Zix": {
+      "games": 1,
+      "wins": 1,
+      "rate": 1.0
+    },
+    "LeBlanc": {
+      "games": 4,
+      "wins": 3,
+      "rate": 0.75
+    },
+    "Lee Sin": {
+      "games": 15,
+      "wins": 10,
+      "rate": 0.667
+    },
+    "Leona": {
+      "games": 19,
+      "wins": 5,
+      "rate": 0.263
+    },
+    "Lillia": {
+      "games": 5,
+      "wins": 4,
+      "rate": 0.8
+    },
+    "Lissandra": {
+      "games": 2,
+      "wins": 2,
+      "rate": 1.0
+    },
+    "Locke": {
+      "games": 5,
+      "wins": 4,
+      "rate": 0.8
+    },
+    "Lucian": {
+      "games": 29,
+      "wins": 13,
+      "rate": 0.448
+    },
+    "Lulu": {
+      "games": 27,
+      "wins": 14,
+      "rate": 0.519
+    },
+    "Lux": {
+      "games": 1,
+      "wins": 1,
+      "rate": 1.0
+    },
+    "Malphite": {
+      "games": 8,
+      "wins": 5,
+      "rate": 0.625
+    },
+    "Malzahar": {
+      "games": 1,
+      "wins": 0,
+      "rate": 0.0
+    },
+    "Maokai": {
+      "games": 12,
+      "wins": 8,
+      "rate": 0.667
+    },
+    "Mel": {
+      "games": 2,
+      "wins": 0,
+      "rate": 0.0
+    },
+    "Milio": {
+      "games": 18,
+      "wins": 7,
+      "rate": 0.389
+    },
+    "Miss Fortune": {
+      "games": 12,
+      "wins": 4,
+      "rate": 0.333
+    },
+    "Naafiri": {
+      "games": 24,
+      "wins": 18,
+      "rate": 0.75
+    },
+    "Nami": {
+      "games": 24,
+      "wins": 13,
+      "rate": 0.542
+    },
+    "Nasus": {
+      "games": 1,
+      "wins": 1,
+      "rate": 1.0
+    },
+    "Nautilus": {
+      "games": 42,
+      "wins": 22,
+      "rate": 0.524
+    },
+    "Neeko": {
+      "games": 39,
+      "wins": 26,
+      "rate": 0.667
+    },
+    "Nidalee": {
+      "games": 3,
+      "wins": 1,
+      "rate": 0.333
+    },
+    "Nocturne": {
+      "games": 26,
+      "wins": 11,
+      "rate": 0.423
+    },
+    "Olaf": {
+      "games": 5,
+      "wins": 3,
+      "rate": 0.6
+    },
+    "Orianna": {
+      "games": 32,
+      "wins": 19,
+      "rate": 0.594
+    },
+    "Ornn": {
+      "games": 12,
+      "wins": 9,
+      "rate": 0.75
+    },
+    "Pantheon": {
+      "games": 36,
+      "wins": 20,
+      "rate": 0.556
+    },
+    "Poppy": {
+      "games": 28,
+      "wins": 19,
+      "rate": 0.679
+    },
+    "Qiyana": {
+      "games": 2,
+      "wins": 2,
+      "rate": 1.0
+    },
+    "Rakan": {
+      "games": 42,
+      "wins": 21,
+      "rate": 0.5
+    },
+    "Rek'Sai": {
+      "games": 6,
+      "wins": 3,
+      "rate": 0.5
+    },
+    "Rell": {
+      "games": 33,
+      "wins": 20,
+      "rate": 0.606
+    },
+    "Renata Glasc": {
+      "games": 19,
+      "wins": 12,
+      "rate": 0.632
+    },
+    "Renekton": {
+      "games": 54,
+      "wins": 31,
+      "rate": 0.574
+    },
+    "Rumble": {
+      "games": 64,
+      "wins": 38,
+      "rate": 0.594
+    },
+    "Ryze": {
+      "games": 43,
+      "wins": 20,
+      "rate": 0.465
+    },
+    "Sejuani": {
+      "games": 34,
+      "wins": 19,
+      "rate": 0.559
+    },
+    "Senna": {
+      "games": 16,
+      "wins": 11,
+      "rate": 0.688
+    },
+    "Seraphine": {
+      "games": 22,
+      "wins": 17,
+      "rate": 0.773
+    },
+    "Shen": {
+      "games": 9,
+      "wins": 8,
+      "rate": 0.889
+    },
+    "Shyvana": {
+      "games": 1,
+      "wins": 0,
+      "rate": 0.0
+    },
+    "Sion": {
+      "games": 40,
+      "wins": 22,
+      "rate": 0.55
+    },
+    "Sivir": {
+      "games": 16,
+      "wins": 9,
+      "rate": 0.562
+    },
+    "Skarner": {
+      "games": 31,
+      "wins": 16,
+      "rate": 0.516
+    },
+    "Smolder": {
+      "games": 5,
+      "wins": 1,
+      "rate": 0.2
+    },
+    "Sona": {
+      "games": 1,
+      "wins": 0,
+      "rate": 0.0
+    },
+    "Swain": {
+      "games": 1,
+      "wins": 1,
+      "rate": 1.0
+    },
+    "Sylas": {
+      "games": 21,
+      "wins": 16,
+      "rate": 0.762
+    },
+    "Syndra": {
+      "games": 8,
+      "wins": 5,
+      "rate": 0.625
+    },
+    "Tahm Kench": {
+      "games": 1,
+      "wins": 0,
+      "rate": 0.0
+    },
+    "Taliyah": {
+      "games": 46,
+      "wins": 28,
+      "rate": 0.609
+    },
+    "Thresh": {
+      "games": 5,
+      "wins": 1,
+      "rate": 0.2
+    },
+    "Tristana": {
+      "games": 6,
+      "wins": 3,
+      "rate": 0.5
+    },
+    "Trundle": {
+      "games": 22,
+      "wins": 12,
+      "rate": 0.545
+    },
+    "Twisted Fate": {
+      "games": 8,
+      "wins": 3,
+      "rate": 0.375
+    },
+    "Udyr": {
+      "games": 1,
+      "wins": 0,
+      "rate": 0.0
+    },
+    "Urgot": {
+      "games": 1,
+      "wins": 0,
+      "rate": 0.0
+    },
+    "Varus": {
+      "games": 46,
+      "wins": 31,
+      "rate": 0.674
+    },
+    "Vayne": {
+      "games": 6,
+      "wins": 5,
+      "rate": 0.833
+    },
+    "Vex": {
+      "games": 1,
+      "wins": 0,
+      "rate": 0.0
+    },
+    "Vi": {
+      "games": 51,
+      "wins": 23,
+      "rate": 0.451
+    },
+    "Viego": {
+      "games": 5,
+      "wins": 1,
+      "rate": 0.2
+    },
+    "Viktor": {
+      "games": 23,
+      "wins": 10,
+      "rate": 0.435
+    },
+    "Vladimir": {
+      "games": 2,
+      "wins": 0,
+      "rate": 0.0
+    },
+    "Volibear": {
+      "games": 2,
+      "wins": 1,
+      "rate": 0.5
+    },
+    "Wukong": {
+      "games": 46,
+      "wins": 26,
+      "rate": 0.565
+    },
+    "Xayah": {
+      "games": 16,
+      "wins": 11,
+      "rate": 0.688
+    },
+    "Xerath": {
+      "games": 1,
+      "wins": 0,
+      "rate": 0.0
+    },
+    "Xin Zhao": {
+      "games": 54,
+      "wins": 24,
+      "rate": 0.444
+    },
+    "Yone": {
+      "games": 29,
+      "wins": 20,
+      "rate": 0.69
+    },
+    "Yorick": {
+      "games": 11,
+      "wins": 1,
+      "rate": 0.091
+    },
+    "Yunara": {
+      "games": 37,
+      "wins": 20,
+      "rate": 0.541
+    },
+    "Zaahen": {
+      "games": 5,
+      "wins": 5,
+      "rate": 1.0
+    },
+    "Zeri": {
+      "games": 7,
+      "wins": 1,
+      "rate": 0.143
+    },
+    "Ziggs": {
+      "games": 27,
+      "wins": 15,
+      "rate": 0.556
+    },
+    "Zyra": {
+      "games": 4,
+      "wins": 3,
+      "rate": 0.75
+    }
+  }
+}
