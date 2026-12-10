@@ -114,6 +114,25 @@ test("draftWinRateEstimate treats tiny-sample champions as league average", () =
   assert.equal(est.sample, 1);
 });
 
+test("draftWinRateEstimate uses real rates for spaced display names (regression)", () => {
+  // globalChampionWinRates is keyed by DISPLAY name ('Xin Zhao'), not id
+  // ('XinZhao'). Passing ids silently fell back to the 50% league average
+  // for every champion whose id differs from its name.
+  const global = {
+    "Xin Zhao": { games: 54, wins: 24, rate: 0.444 },
+    "Miss Fortune": { games: 12, wins: 4, rate: 0.333 },
+    Rumble: { games: 64, wins: 38, rate: 0.594 },
+  };
+  // (0.444 + 0.333 + 0.594 + 0.5 + 0.5) / 5 = 0.4742 — real rates, not 50%
+  const est = draftWinRateEstimate(["Xin Zhao", "Miss Fortune", "Rumble"], global);
+  assert.ok(Math.abs(est.estimate - 0.4742) < 1e-9, `got ${est.estimate}`);
+  assert.equal(est.sample, 12); // smallest sample among picked champions
+  // The same champions passed as ids must NOT get the real rates — this is
+  // what the old call site did, and it produced the wrong 53% on screen.
+  const byId = draftWinRateEstimate(["XinZhao", "MissFortune", "Rumble"], global);
+  assert.ok(Math.abs(byId.estimate - 0.5188) < 1e-9, `id lookup unexpectedly matched: ${byId.estimate}`);
+});
+
 test("pct formats rates", () => {
   assert.equal(pct(0.667), "67%");
   assert.equal(pct(0), "0%");
