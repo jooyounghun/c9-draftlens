@@ -122,7 +122,6 @@ function renderAll() {
 
 function renderScoreboard() {
   const score = seriesScore(series);
-  const names = Object.keys(score);
   $("score-blue").querySelector(".score-name").textContent = series.teams.blue;
   $("score-red").querySelector(".score-name").textContent = series.teams.red;
   $("score-blue").querySelector(".score-num").textContent = score[series.teams.blue] ?? 0;
