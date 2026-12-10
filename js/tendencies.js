@@ -160,8 +160,10 @@ export function howToWinCards(team) {
  * slots count as 50% (league average). Sample size = the smallest games
  * count among the picked champions (0 if none picked yet).
  *
- * @param {string[]} picks champion ids picked so far (0-5)
- * @param {object} globalRates {champ: {games, wins, rate}}
+ * @param {string[]} picks champion DISPLAY names picked so far (0-5) —
+ *   the global rates table is keyed by display name, not champion id, so
+ *   callers must map ids to names first (see app.js renderWinRate)
+ * @param {object} globalRates {champ display name: {games, wins, rate}}
  * @returns {{estimate: number|null, sample: number, note: string}}
  */
 export function draftWinRateEstimate(picks, globalRates) {

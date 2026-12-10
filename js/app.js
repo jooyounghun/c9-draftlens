@@ -323,8 +323,13 @@ function renderStatList(el, entries, fmt) {
 
 function renderWinRate() {
   const game = series.current;
-  const blue = draftWinRateEstimate(game.bluePicks, TENDENCIES.globalChampionWinRates);
-  const red = draftWinRateEstimate(game.redPicks, TENDENCIES.globalChampionWinRates);
+  // draftWinRateEstimate looks up the NAME-keyed global win-rate table, but
+  // the draft state stores champion IDs — map to display names first, so
+  // champions whose ID differs from their name (Xin Zhao, Miss Fortune,
+  // Lee Sin, ...) use their real rate instead of the 50% fallback.
+  const toNames = (ids) => ids.map((id) => CHAMP_BY_ID.get(id)?.name || id);
+  const blue = draftWinRateEstimate(toNames(game.bluePicks), TENDENCIES.globalChampionWinRates);
+  const red = draftWinRateEstimate(toNames(game.redPicks), TENDENCIES.globalChampionWinRates);
   const fmtSide = (el, team, est) => {
     el.innerHTML = "";
     const name = document.createElement("div");
