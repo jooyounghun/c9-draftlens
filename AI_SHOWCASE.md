@@ -57,7 +57,7 @@ After the fixes: roster picks = feed picks **exactly** for all four showcase
 teams (Cloud9 Kia 710 = 710, Team Liquid 565 = 565, LYON 470 = 470,
 Disguised 425 = 425), 0 unresolved reversals, 0 unresolvable objectives.
 
-**App logic — caught by unit tests.** 29 unit tests (Fearless rules, draft
+**App logic — caught by unit tests.** 30 unit tests (Fearless rules, draft
 state machine, tendency math) caught three real bugs plus one more:
 
 1. **Series wins counted by side, not team name.** After the side swap
