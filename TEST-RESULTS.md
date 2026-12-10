@@ -243,3 +243,31 @@ matches the ignore rule; `data/draft-tendencies.json` is NOT ignored
 - No live deploy, no GitHub repo, no submission, no demo video.
 - The `grid-!validated-series` reversal event (1 occurrence) was counted but
   not investigated further; it did not affect validation.
+
+## Update 2026-12-10 — win-rate estimate bug fix (ID vs display-name lookup)
+
+- **Bug found during demo-video verification:** `draftWinRateEstimate` looked up
+  `globalChampionWinRates` by champion **ID** (`'XinZhao'`) while the JSON is keyed
+  by display **name** (`'Xin Zhao'`). Every champion whose ID differs from its
+  name (Xin Zhao, Miss Fortune, Lee Sin, Twisted Fate, …) fell back to the 50%
+  league average. The first video render showed 53% for the scripted Team
+  Liquid picks; the correct value is 52%.
+- **Fix:** `app.js` `renderWinRate()` now maps pick IDs to display names via
+  `CHAMP_BY_ID` before calling the estimate; the JSDoc in `tendencies.js` now
+  states picks are display names. Regression test added (`'Xin Zhao'` 0.444,
+  `'Miss Fortune'` 0.333, asserting the real-rate estimate 0.4742 and that the
+  old id-lookup path gives the wrong 0.5188).
+- **Tests: 30/30 pass** (29 existing + 1 new). Recomputed with the app's own code
+  against the real JSON: scripted picks give Cloud9 **60%** (0.5994, sample 35)
+  and Team Liquid **52%** (0.5154, sample 40). The 53% at ~110s in the video
+  (Game 2, single Varus pick) is correct and unchanged: Varus's global rate is
+  0.674 and its ID equals its name, so the fix does not affect it.
+- **Redeployed:** preview `494826qpls` and production `va5idtg2uw`, both
+  curl-verified serving the fixed files (production `js/app.js` contains the
+  `toNames` mapping).
+- **Video re-rendered:** `demo-video.mp4`, 2:48, 15.9 MB — win-rate now 52% on
+  screen, in narration, and in subtitles; frames re-checked at 5/20/45/70/86/
+  95/110/135/150/163s. The 53% render is kept as
+  `video-work/demo-video-53pct-backup.mp4`.
+- **Status now:** preview + production live, GitHub repo created, demo video
+  recorded (YouTube upload pending), JetBrains codes still pending (~Dec 17).
