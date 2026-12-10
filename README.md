@@ -4,9 +4,7 @@ A Fearless Draft organizer and macro scouting web app for League of Legends
 coaches — built for the **Cloud9 x JetBrains "Sky's The Limit" Hackathon
 2026, Category 2 (LoL: Macro Scouting & Draft Management System)**.
 
-**Live demo (preview):** https://preview-llxg--draftlens.amplify.app
-**Live demo (production):** *coming soon — production deployment pending;
-the preview link above is the working demo for now.*
+**Live demo:** https://draftlens.amplify.app (production; preview/staging: https://preview-llxg--draftlens.amplify.app)
 
 ## What it is
 
