@@ -114,10 +114,10 @@ app bug), are in [TEST-RESULTS.md](TEST-RESULTS.md).
 
 - [METHODOLOGY.md](METHODOLOGY.md) — approach, Fearless rule semantics,
   data pipeline and validation, worked examples, honest win-rate labeling.
-- [TOOLING.md](TOOLING.md) — **DRAFT**: which JetBrains tools are used and
-  what each one did. The participant codes (All Products Pack + AI
-  Ultimate) are due by email around 2026-12-17; the file lists exactly what
-  must be completed after they arrive.
+- [TOOLING.md](TOOLING.md) — which JetBrains tools are used and what each
+  one did. The WebStorm session is done (project opened, inspection run,
+  `.idea/` committed); JetBrains Air + Junie are pending the participant
+  codes due by email around 2026-12-17.
 - [AI_SHOWCASE.md](AI_SHOWCASE.md) — the Best AI-Powered Workflow Story
   entry: the agentic workflow that built this project, what it caught, and
   the planned JetBrains Air + Junie session (pending the codes).
