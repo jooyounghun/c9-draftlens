@@ -6,6 +6,7 @@ app for League of Legends coaches.
 (LoL): Macro Scouting & Draft Management System**.
 **Status:** Built and tested 2026-12-10. Live preview:
 https://preview-llxg--draftlens.amplify.app
+Production: https://draftlens.amplify.app
 
 ## The problem
 
@@ -174,7 +175,7 @@ spreadsheet.
 
 ## Testing
 
-- **29 unit tests, 0 failures** (`npm test`): Fearless rule module, draft
+- **30 unit tests, 0 failures** (`npm test`): Fearless rule module, draft
   state machine, tendency math. Three real logic bugs were caught and fixed
   by these tests (series wins counted by side instead of team name, Soft
   Fearless locking by side instead of team, win-rate estimate dropping
