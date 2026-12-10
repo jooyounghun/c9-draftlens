@@ -103,7 +103,7 @@ champion data (`data/champions.json`) are committed — never raw feed files.
 ## Tests
 
 ```bash
-npm test   # node --test: 29 unit tests (Fearless rules, draft state machine, tendency math)
+npm test   # node --test: 30 unit tests (Fearless rules, draft state machine, tendency math)
 ```
 
 Full results, including end-to-end tests with real data (33/34 — the one
