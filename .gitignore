@@ -1,0 +1,12 @@
+# C9 DraftLens — do not commit GRID data (proprietary, hackathon-only license)
+stl-hackathon-2026-grid-starter/
+*.zst
+*.jsonl
+*.parquet
+*.sqlite
+*.duckdb
+# local dev
+.venv/
+__pycache__/
+.pytest_cache/
+.DS_Store

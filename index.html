@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>C9 DraftLens — Fearless Draft Organizer &amp; Macro Scouting</title>
+<meta name="description" content="A Fearless Draft organizer and macro scouting tool for LoL coaches. Run a best-of series draft with shrinking champion pools, see real opponent pick/ban tendencies from GRID pro data, and get data-backed counter-strategies.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <div class="logo">C9</div>
+    <div>
+      <h1>DraftLens</h1>
+      <p class="tagline">Fearless Draft organizer &amp; macro scouting for LoL coaches</p>
+    </div>
+  </div>
+  <div class="top-meta">
+    <span id="data-source">Loading GRID data…</span>
+    <button id="copy-summary" class="btn btn-primary" type="button">Copy draft summary</button>
+  </div>
+</header>
+
+<main class="layout">
+  <!-- ======================= LEFT: SETUP + DRAFT ======================= -->
+  <section class="col-main">
+    <section class="card" id="setup-card">
+      <h2>Series setup</h2>
+      <div class="setup-grid">
+        <label class="field">Your team
+          <select id="team-a"></select>
+        </label>
+        <span class="vs">vs</span>
+        <label class="field">Opponent
+          <select id="team-b"></select>
+        </label>
+        <fieldset class="field">
+          <legend>Format</legend>
+          <div class="seg" id="format-seg">
+            <button type="button" data-format="BO3" class="seg-btn active">Best of 3</button>
+            <button type="button" data-format="BO5" class="seg-btn">Best of 5</button>
+          </div>
+        </fieldset>
+        <fieldset class="field">
+          <legend>Fearless Draft</legend>
+          <div class="seg" id="fearless-seg">
+            <button type="button" data-mode="full" class="seg-btn active" title="2025–26 standard: a pick locks the champion for both teams">Full (standard)</button>
+            <button type="button" data-mode="soft" class="seg-btn" title="LPL 2024 variant: a pick locks it only for the picking team">Soft</button>
+            <button type="button" data-mode="off" class="seg-btn" title="No carry-over between games">Off</button>
+          </div>
+        </fieldset>
+        <fieldset class="field">
+          <legend>Blue side from Game 2</legend>
+          <div class="seg" id="side-seg">
+            <button type="button" data-side="alternate" class="seg-btn active" title="Sides swap every game">Alternate</button>
+            <button type="button" data-side="loser" class="seg-btn" title="Loser of the previous game picks blue">Loser picks</button>
+            <button type="button" data-side="winner" class="seg-btn" title="Winner of the previous game picks blue">Winner picks</button>
+          </div>
+        </fieldset>
+      </div>
+      <div class="setup-actions">
+        <button id="start-series" class="btn btn-primary" type="button">Start series</button>
+        <button id="reset-series" class="btn" type="button">Reset series</button>
+        <p class="hint" id="setup-hint">Changing the setup starts a fresh series. State resets on refresh — this is a demo with fixed GRID data.</p>
+      </div>
+    </section>
+
+    <section class="card" id="score-card">
+      <div class="scoreboard">
+        <div class="score-team" id="score-blue">
+          <span class="score-name">—</span>
+          <span class="score-num">0</span>
+        </div>
+        <div class="score-mid">
+          <span id="score-line">No series yet</span>
+          <span id="game-line">Game 1</span>
+        </div>
+        <div class="score-team" id="score-red">
+          <span class="score-name">—</span>
+          <span class="score-num">0</span>
+        </div>
+      </div>
+      <div class="pool-banner" id="pool-banner">Champion pool: 173 available</div>
+      <div class="winner-banner hidden" id="winner-banner"></div>
+    </section>
+
+    <section class="card" id="draft-card">
+      <div class="draft-head">
+        <h2>Draft board <span class="step" id="draft-step">Game 1 · 0/20</span></h2>
+        <div class="draft-actions">
+          <button id="undo-btn" class="btn btn-small" type="button" disabled>Undo</button>
+          <button id="reset-game-btn" class="btn btn-small" type="button">Reset game</button>
+        </div>
+      </div>
+      <p class="turn" id="turn-line">Start a series to begin the draft.</p>
+      <div class="board">
+        <div class="side-col blue-side">
+          <h3 id="blue-label">Blue</h3>
+          <div class="slots-label">Bans</div>
+          <div class="slots" id="blue-bans"></div>
+          <div class="slots-label">Picks</div>
+          <div class="slots" id="blue-picks"></div>
+        </div>
+        <div class="side-col red-side">
+          <h3 id="red-label">Red</h3>
+          <div class="slots-label">Bans</div>
+          <div class="slots" id="red-bans"></div>
+          <div class="slots-label">Picks</div>
+          <div class="slots" id="red-picks"></div>
+        </div>
+      </div>
+      <div class="winrate" id="winrate">
+        <div class="wr-side" id="wr-blue"></div>
+        <div class="wr-note">Live draft win-rate estimate — historical data only, not a prediction model.</div>
+        <div class="wr-side" id="wr-red"></div>
+      </div>
+      <div class="record-winner hidden" id="record-winner">
+        <span>Draft complete — who won the game?</span>
+        <button id="win-blue" class="btn btn-primary" type="button"></button>
+        <button id="win-red" class="btn btn-primary" type="button"></button>
+      </div>
+      <p class="toast hidden" id="toast" role="status"></p>
+    </section>
+
+    <section class="card" id="grid-card">
+      <h2>Champion pool</h2>
+      <div class="grid-controls">
+        <input id="champ-search" type="search" placeholder="Search champions…" aria-label="Search champions">
+        <div class="role-filters" id="role-filters"></div>
+      </div>
+      <p class="grid-count" id="grid-count"></p>
+      <div class="champ-grid" id="champ-grid"></div>
+    </section>
+  </section>
+
+  <!-- ======================= RIGHT: SCOUTING ======================= -->
+  <aside class="col-side">
+    <section class="card">
+      <h2>Opponent scouting</h2>
+      <div class="tabs" role="tablist" aria-label="Scouting panels">
+        <button type="button" class="tab active" data-tab="tendencies" role="tab" aria-selected="true">Tendencies</button>
+        <button type="button" class="tab" data-tab="howto" role="tab" aria-selected="false">How to win</button>
+        <button type="button" class="tab" data-tab="macro" role="tab" aria-selected="false">Macro</button>
+      </div>
+
+      <div class="tab-panel" id="panel-tendencies">
+        <p class="sample" id="opp-sample"></p>
+        <h3>Top picks</h3>
+        <ol class="stat-list" id="opp-picks"></ol>
+        <h3>Top bans</h3>
+        <ol class="stat-list" id="opp-bans"></ol>
+        <h3>First-pick priority (Game 1)</h3>
+        <ol class="stat-list" id="opp-first"></ol>
+        <h3>Game 1 → later games</h3>
+        <ol class="stat-list" id="opp-shift"></ol>
+        <p class="stat-note" id="opp-depth"></p>
+      </div>
+
+      <div class="tab-panel hidden" id="panel-howto">
+        <p class="sample">Counter-strategies computed from the opponent's GRID data. Every card shows its evidence.</p>
+        <div id="howto-cards"></div>
+      </div>
+
+      <div class="tab-panel hidden" id="panel-macro">
+        <p class="sample">Early-objective tendencies from the same matches. Rates are per game; N is the games counted.</p>
+        <table class="macro-table">
+          <thead><tr><th>Objective</th><th id="macro-opp-name">Opponent</th><th id="macro-our-name">Your team</th></tr></thead>
+          <tbody id="macro-body"></tbody>
+        </table>
+        <p class="stat-note">First blood, dragon, herald, baron and tower are counted from the first occurrence in each game (GRID feed events).</p>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>How Fearless works</h2>
+      <ul class="rules">
+        <li><strong>Full Fearless (2025–26 standard):</strong> a champion picked in an earlier game can't be picked by either team for the rest of the series.</li>
+        <li><strong>Bans don't carry over.</strong> Each game has 10 fresh bans (5 per team). A champion banned but never picked is available next game.</li>
+        <li><strong>Pool shrink:</strong> 10 champions locked after Game 1, 20 after Game 2, 30 after Game 3, 40 after Game 4 — plus that game's 10 fresh bans.</li>
+        <li>Rules reset when the series ends. Fearless never applies to best-of-1.</li>
+        <li>Sources: 2026 LCK / LTA Fearless Draft rules; GRID pro match data 2025–26.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>About the data</h2>
+      <p class="about" id="about-data">All tendency numbers come from the official GRID dataset (Cloud9 x JetBrains starter repo), 2025–26 seasons. Picks and wins are cross-checked against the meta tables; every number shows its sample size. Champion icons: Riot Data Dragon CDN (v16.24.1).</p>
+    </section>
+  </aside>
+</main>
+
+<footer class="footer">
+  <p>C9 DraftLens — built for the Cloud9 x JetBrains “Sky's The Limit” Hackathon 2026, Category 2 (LoL). Not affiliated with Cloud9, Riot Games, or GRID. Champion names and icons © Riot Games, used under Riot's developer policies.</p>
+</footer>
+
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

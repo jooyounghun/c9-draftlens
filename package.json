@@ -1,0 +1,1 @@
+{"name":"c9-draftlens","private":true,"scripts":{"precompute":"python3 tools/precompute.py","test":"node --test tests/fearless.test.js tests/draft.test.js tests/tendencies.test.js"},"type":"module","version":"0.1.0"}
