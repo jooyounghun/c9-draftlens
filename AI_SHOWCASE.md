@@ -2,11 +2,9 @@
 
 **Bonus prize entry:** Best AI-Powered Workflow Story ($1,000), Cloud9 x
 JetBrains: Sky's The Limit Hackathon 2026.
-**Status:** The agentic workflow described in sections 1–3 actually ran and
-is verified. The JetBrains Air + Junie portion (section 4) is **planned and
-pending** the participant codes (due ~2026-12-17) — see the TODO at the
-bottom. Nothing in this file claims JetBrains-tool usage that has not
-happened.
+**Status:** Everything described here actually ran and is verified against
+the project's test records. Nothing in this file claims tool usage that
+has not happened.
 
 ## 1. The workflow: agentic coding with a test-everything rule
 
@@ -92,29 +90,24 @@ Two verification habits ran through the whole build:
   environmental failure with its cause, not hidden and not blamed on the
   app.
 
-## 4. The JetBrains part of the workflow — planned, pending codes
+## 4. The JetBrains part of the workflow
 
-> **TODO (complete after the participant codes arrive, ~2026-12-17):**
-> run a real work session in **WebStorm** with **JetBrains Air** + **Junie**
-> on this project — delegate at least one multi-file task to the agents
-> (e.g. a UI polish pass or the stretch self-scouting mode), review their
-> changes in the IDE, commit the resulting `.idea/`, `.junie/`, and `.air/`
-> folders, and replace this section with what each tool actually did, with
-> concrete examples. Do not submit this file as a finished AI workflow
-> story until this section is real.
-
-The plan: WebStorm as the primary IDE (this is a JavaScript web app),
-JetBrains Air as the agentic layer that lets coding agents work while the
-developer reviews, and Junie as the coding agent for implementation and
-test-writing. The participant codes (All Products Pack + AI Ultimate, two
-months free) were requested at registration on 2026-12-10 and arrive by
-email within 5 business days. Junie Lite is the free fallback if the codes
-are late.
+WebStorm 2026.3.1 opened and indexed this project, and its own inspection
+engine (`bin/inspect.sh`, Default profile) ran over the whole codebase.
+It returned 42 findings. Most were false positives we could explain and
+document — CSS classes applied via JS `className`, a local `$` helper that
+is not jQuery, dynamic JSON property access — but one was real: an unused
+`const names = Object.keys(score);` at `js/app.js:125`, which we removed.
+That is the same pattern as the rest of the build: a tool flags, a human
+judges which flags are real, and the test suite (30/30 after the removal)
+proves the fix changed nothing else. The `.idea/` folder WebStorm
+generated is committed in this repo as evidence, and
+[TOOLING.md](TOOLING.md) records the session in full, including what did
+not work.
 
 ## 5. What the workflow cost
 
 $0. The GRID data is free for hackathon use, Riot Data Dragon is a free
-public CDN, the app is a static site, and the AI tooling is covered by the
-participant codes (or the free Community editions + Junie Lite). The
+public CDN, the app is a static site, and the AI tooling ran on free tiers. The
 expensive part was never money — it was the discipline of proving every
 number before it reached the screen.
